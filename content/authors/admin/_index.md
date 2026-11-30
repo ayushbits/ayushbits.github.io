@@ -91,4 +91,4 @@ Previously, I completed my PhD at <a href="https://www.cse.iitb.ac.in">CSE, IIT 
 In my spare time, I enjoy playing table tennis and cricket, and reading about Indian culture, the Rāmāyaṇa, and the Mahābhārata .  
 
 {{< icon name="download" pack="fas" >}} Download my {{< staticref "uploads/Resume_Ayush.pdf" "newtab" >}}resumé{{< /staticref >}}  
-(Last updated: Sep 2026)
+(Last updated: Nov 2026)
