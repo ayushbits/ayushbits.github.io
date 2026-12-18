@@ -18,7 +18,7 @@
       <pubDate>Fri, 12 Dec 2025 18:45:00 +0530</pubDate>
       <guid>https://ayushbits.github.io/talk/tutorial-at-premi-2025-beyond-transformers-deep-dive-into-mamba-and-ssms/</guid>
       <description>&lt;p&gt;&lt;strong&gt;Beyond Transformers: A Deep Dive into Mamba and State Space Models&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Presented at the 11th International Conference on Pattern Recognition and Machine Intelligence (PReMI 2025), IIT Delhi.&lt;/p&gt;
+&lt;p&gt;Presented to 100+ attendees at the 11th International Conference on Pattern Recognition and Machine Intelligence (PReMI 2025), IIT Delhi.&lt;/p&gt;
 &lt;p&gt;The talk covered:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;State Space Models (SSMs) fundamentals and evolution&lt;/li&gt;
@@ -46,7 +46,7 @@
 &lt;li&gt;GPU-based training and efficient model serving&lt;/li&gt;
 &lt;li&gt;Architecture insights &amp;amp; mixed-precision training techniques&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Co-presented with Dr. Manish Modani and team from NVIDIA NVAITC.&lt;/p&gt;
+&lt;p&gt;Co-presented with Dr. Manish Modani and the NVIDIA NVAITC team to 150+ attendees.&lt;/p&gt;
 &lt;p&gt;Built for AI developers, researchers, and engineers eager to scale their models with cutting-edge compute infrastructure.&lt;/p&gt;
 </description>
     </item>

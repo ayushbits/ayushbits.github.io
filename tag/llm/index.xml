@@ -5,12 +5,21 @@
     <link>https://ayushbits.github.io/tag/llm/</link>
       <atom:link href="https://ayushbits.github.io/tag/llm/index.xml" rel="self" type="application/rss+xml" />
     <description>LLM</description>
-    <generator>Wowchemy (https://wowchemy.com)</generator><lastBuildDate>Tue, 09 Dec 2025 14:00:00 +0530</lastBuildDate>
+    <generator>Wowchemy (https://wowchemy.com)</generator><lastBuildDate>Wed, 29 Jul 2026 20:00:00 +0530</lastBuildDate>
     <image>
       <url>https://ayushbits.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
       <title>LLM</title>
       <link>https://ayushbits.github.io/tag/llm/</link>
     </image>
+    
+    <item>
+      <title>Frontier Bits: Distributed LLM Training with NVIDIA Megatron</title>
+      <link>https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/</link>
+      <pubDate>Wed, 29 Jul 2026 20:00:00 +0530</pubDate>
+      <guid>https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/</guid>
+      <description>&lt;p&gt;I led a technical session on NVIDIA Megatron at Frontier Bits, hosted by Soket AI Labs in collaboration with Women in Product India. We discussed data preparation, pretraining, and post-training, as well as how tensor, pipeline, context, and expert parallelism divide the training workload across accelerators.&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>CASML 2025 - LLM Development Workshop at IISc Bangalore</title>
@@ -25,7 +34,7 @@
 &lt;li&gt;GPU-based training and efficient model serving&lt;/li&gt;
 &lt;li&gt;Architecture insights &amp;amp; mixed-precision training techniques&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;Co-presented with Dr. Manish Modani and team from NVIDIA NVAITC.&lt;/p&gt;
+&lt;p&gt;Co-presented with Dr. Manish Modani and the NVIDIA NVAITC team to 150+ attendees.&lt;/p&gt;
 &lt;p&gt;Built for AI developers, researchers, and engineers eager to scale their models with cutting-edge compute infrastructure.&lt;/p&gt;
 </description>
     </item>
