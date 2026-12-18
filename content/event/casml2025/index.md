@@ -38,6 +38,6 @@ Day 2 hands-on technical workshop in collaboration with NVIDIA, covering:
 - GPU-based training and efficient model serving
 - Architecture insights & mixed-precision training techniques
 
-Co-presented with Dr. Manish Modani and team from NVIDIA NVAITC.
+Co-presented with Dr. Manish Modani and the NVIDIA NVAITC team to 150+ attendees.
 
 Built for AI developers, researchers, and engineers eager to scale their models with cutting-edge compute infrastructure.

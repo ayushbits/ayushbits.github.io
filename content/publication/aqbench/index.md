@@ -23,6 +23,8 @@ featured: true
 
 url_pdf: 'https://openreview.net/pdf/7cfaccf477b61eab48a092e179113e114131488b.pdf'
 links:
+  - name: OpenReview
+    url: 'https://openreview.net/forum?id=9VdHenNk02'
   - name: NeurIPS poster
     url: 'https://neurips.cc/virtual/2026/loc/sydney/poster/139706'
 ---

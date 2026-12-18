@@ -37,11 +37,6 @@ experience:
       * Providing technical expertise on NVIDIA GPU acceleration, large language models, and AI infrastructure
       * Architecting scalable AI solutions for diverse industry verticals
       * Mentoring teams on best practices for AI/ML model development and deployment
-      * Led "LLM Development from Scratch" workshop series attended by 1,000+ participants from IITs, CDAC, and AI startups
-      * Industry talk on Mamba and state space models at PReMI 2025, IIT Delhi (100+ attendees)
-      * 3-hour hands-on LLM workshop at Conference on Scientific ML, IISc Bangalore (150+ attendees)
-      * 10+ sessions at CDAC, IITs, SAIL, and Thapar University on NVIDIA AI stack
-
 
   - title: Adjunct Faculty
     company: IIT Kharagpur

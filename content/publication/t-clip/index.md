@@ -19,15 +19,17 @@ summary: '**TL;DR:** Adapts CLIP to thermal images using physics-aware captions 
 tags: []
 featured: true
 
-url_pdf: 'https://arxiv.org/pdf/2606.00673'
+url_pdf: 'https://openreview.net/pdf?id=vlzqdDvDcu'
 url_code: ''
 url_dataset: ''
 url_poster: ''
 url_slides: ''
 url_video: ''
 links:
-  - name: arXiv
+  - name: OpenReview
+    url: 'https://openreview.net/forum?id=vlzqdDvDcu'
+  - name: arXiv preprint
     url: 'https://arxiv.org/abs/2606.00673'
 ---
 
-Published in **Transactions on Machine Learning Research (TMLR)** in November 2026. The preprint is available on [arXiv](https://arxiv.org/abs/2606.00673).
+Published in **Transactions on Machine Learning Research (TMLR)**.

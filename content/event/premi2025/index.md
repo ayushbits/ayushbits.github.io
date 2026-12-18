@@ -34,7 +34,7 @@ projects: []
 
 **Beyond Transformers: A Deep Dive into Mamba and State Space Models**
 
-Presented at the 11th International Conference on Pattern Recognition and Machine Intelligence (PReMI 2025), IIT Delhi.
+Presented to 100+ attendees at the 11th International Conference on Pattern Recognition and Machine Intelligence (PReMI 2025), IIT Delhi.
 
 The talk covered:
 - State Space Models (SSMs) fundamentals and evolution
