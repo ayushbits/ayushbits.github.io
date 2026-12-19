@@ -10,6 +10,10 @@ all_day: true
 publishDate: '2026-12-16T00:00:00+05:30'
 tags: [Agentic AI, Foundation Models, Inference, NVIDIA]
 featured: true
+image:
+  placement: 2
+  alt_text: 'Ayush Maheshwari and the panelists on stage at the Agentic AI Workshop at IIT Delhi'
+  caption: 'The Rise of Autonomous Agentic AI panel at IIT Delhi on December 16, 2026.'
 links:
   - name: Workshop programme
     url: https://agentic-iitd-2026.vercel.app/programme.html

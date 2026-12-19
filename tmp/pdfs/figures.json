@@ -1,0 +1,279 @@
+[
+  {
+    "slug": "aggregate-lf-acl",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\aggregate-lf-acl.pdf",
+    "page": 1,
+    "caption": [
+      306.144287109375,
+      229.5407257080078,
+      526.0774536132812,
+      299.3580017089844
+    ],
+    "text": "Figure 1: Pictorial depiction of our WISDOM work-\nflow. A small labeled-set is used to automatically induce\nLFs. This labeled set is split equally into supervised set\nand validation set to be used by our re-weighted semi-\nsupervised data programming algorithm along with the\nunlabeled set."
+  },
+  {
+    "slug": "dyngan",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\content\\publication\\dyngan\\dyngan.pdf",
+    "page": 0
+  },
+  {
+    "slug": "eigen-ml4health",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\eigen-ml4health.pdf",
+    "page": 1,
+    "caption": [
+      72.0,
+      393.909912109375,
+      539.9929809570312,
+      475.60345458984375
+    ],
+    "text": "Figure 1: Illustration of the Labeling Functions (LFs) creation process. We demonstrate how domain experts\ncan leverage their knowledge to define LFs based on certain heuristics. Examples include, the\nposition of specific fields within a document, the recognition of certain patterns or keywords in\nthe text, or the spatial relationships between visual and textual elements. This encoding of expert\nknowledge enables our model to extend its learning from a few labeled data points to a much larger,\nunlabeled data set (The colour of boxes in image and LF same signifies that boxes classified by\napplying that particular labeling function)."
+  },
+  {
+    "slug": "elec-pune",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\elec-pune.pdf",
+    "page": 0
+  },
+  {
+    "slug": "emnlp-dictdis",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\emnlp-dictdis.pdf",
+    "page": 0,
+    "caption": [
+      306.144287109375,
+      326.6348571777344,
+      526.078125,
+      422.33056640625
+    ],
+    "text": "Figure 1: Example from our test set where DICTDIS\nchooses a contextually appropriate phrase from the\nmultiple constraints while the constrained model\nLeca (Chen et al., 2021b) picks a random phrase. In ad-\ndition to presenting text in the Devanagari script, translit-\nerations are also presented in IAST format for ease of\nreading. In all our experiments, we present phrasal\nforms in Devanagari only (and not IAST)."
+  },
+  {
+    "slug": "fair_lfs_induction",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\fair_lfs_induction.pdf",
+    "page": 1,
+    "caption": [
+      70.85653686523438,
+      243.33670043945312,
+      525.6656494140625,
+      291.21002197265625
+    ],
+    "text": "Figure 1: The flow of our approach. We first generate rules in the candidate rule generation block and then filter\nthem using different respective approaches (such as with SNUBA (Varma and R\u00e9, 2018), GRASP (Shnarch et al.,\n2017) and Classifier weights) as also with FAIR. The final committed rule set is passed on to the semi-supervised\nlabel aggregation approaches for the final performance on the downstream task."
+  },
+  {
+    "slug": "indicparam",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\indicparam.pdf",
+    "page": 1,
+    "caption": [
+      70.85453796386719,
+      311.9309997558594,
+      524.4121704101562,
+      337.197265625
+    ],
+    "text": "Figure 1: Average performance for all languages on IndicParam. Except DeepSeek-V3.2, all closed models out-\nperform best performing open-weight models."
+  },
+  {
+    "slug": "joint_learning_hyperbolic",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\joint_learning_hyperbolic.pdf",
+    "page": 5,
+    "caption": [
+      75.6259994506836,
+      206.3985137939453,
+      286.6438293457031,
+      216.36111450195312
+    ],
+    "text": "Figure 1: Gaussian used for the synthetic experiment"
+  },
+  {
+    "slug": "lexgen-acl",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\lexgen-acl.pdf",
+    "page": 2,
+    "caption": [
+      70.85453796386719,
+      381.4807434082031,
+      524.4942626953125,
+      427.31060791015625
+    ],
+    "text": "Figure 1: Model architecture of the LexGen framework. For an input English phrase, we show sample outputs for\nthree settings we adopt in our experiments. The dashed blue boxes demonstrate the output for IDDT and DDST\nexperimental settings. We introduce a domain routing layer after every self-attention layer in each decoder block.\nThe gating layer learns to route each decoder input through either a domain-specific layer or a shared generic layer."
+  },
+  {
+    "slug": "loresmt-nmt",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\loresmt-nmt.pdf",
+    "page": 0
+  },
+  {
+    "slug": "naacl-arise",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\naacl-arise.pdf",
+    "page": 0,
+    "caption": [
+      306.144287109375,
+      543.968017578125,
+      524.4229736328125,
+      568.8856201171875
+    ],
+    "text": "Figure 1:\nOverview of ARISE (Automatic Rule\nInduction using Syntactic tree gEneralization)."
+  },
+  {
+    "slug": "ocr-icdar",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\content\\publication\\ocr-icdar\\ocr-icdar.pdf",
+    "page": 0,
+    "caption": [
+      311.97802734375,
+      372.6677551269531,
+      563.035888671875,
+      398.5710754394531
+    ],
+    "text": "Fig. 1.\nSample chaotic scenes with predictions of our model (top left of\neach box). License plates at varying scales and orientations/locations (in the\ncamera window) motivate the use of inception-based CNN and attention."
+  },
+  {
+    "slug": "ocr-sanskrit-emnlp",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\ocr-sanskrit-emnlp.pdf",
+    "page": 0,
+    "caption": [
+      306.144287109375,
+      380.6715393066406,
+      524.4257202148438,
+      404.6326599121094
+    ],
+    "text": "Figure 1: Image samples from different pages of our\ndataset."
+  },
+  {
+    "slug": "parambench",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\parambench.pdf",
+    "page": 1,
+    "caption": [
+      88.32600402832031,
+      340.7687683105469,
+      507.0043029785156,
+      350.7313537597656
+    ],
+    "text": "Figure 1: Average performance of evaluated models on ParamBench, categorized by the parameter sizes."
+  },
+  {
+    "slug": "parsetree-ijcnn",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\parsetree-ijcnn.pdf",
+    "page": 0,
+    "caption": [
+      311.9779968261719,
+      345.0045166015625,
+      563.037353515625,
+      371.3146667480469
+    ],
+    "text": "Fig. 1.\nFor a given example\nA man is driving down a lonely\nroad a) shows an output of parse tree from Gumbel Tree-LSTM and b)\noutput using our approach."
+  },
+  {
+    "slug": "rep_learning",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\content\\publication\\rep_learning\\rep_learning.pdf",
+    "page": 1,
+    "caption": [
+      348.5968933105469,
+      244.14242553710938,
+      502.1488342285156,
+      253.8290252685547
+    ],
+    "text": "Fig. 1: Illustration of GAN framework"
+  },
+  {
+    "slug": "reweighing-loss-aaai23",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\reweighing-loss-aaai23.pdf",
+    "page": 1,
+    "caption": [
+      54.00000762939453,
+      230.89552307128906,
+      292.50469970703125,
+      317.5700378417969
+    ],
+    "text": "Figure 1: Knowledge distillation (KD) performed on CI-\nFAR100, with ResNet 8 as a student model. Sub\ufb01g-\nure (a) uses ResNet110 as teacher whereas sub\ufb01gure (b)\nuses ResNet20 as teacher. KD performed with uniformly\nweighted (\u03bba) performs poorly as the gap between the learn-\ning capacities of the teacher and student models increases. In\nboth the cases, AMAL with the weights learned performs the\nbest."
+  },
+  {
+    "slug": "rules-short-acl",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\rules-short-acl.pdf",
+    "page": 1,
+    "caption": [
+      72.0,
+      212.19447326660156,
+      291.9262390136719,
+      280.7370910644531
+    ],
+    "text": "Figure 1: For the input \u2018The cat sat\u2019, DIORA computes\ne(i1, j1) compatibility score for each pair of neighbor-\ning constituents. l(i1, j1) is computed using triggered\nrules for each span and it interacts with the compati-\nbility score in our loss function as explained in Sec-\ntion 3.1."
+  },
+  {
+    "slug": "saamayik",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\saamayik.pdf",
+    "page": 0
+  },
+  {
+    "slug": "semi-dp-acl",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\semi-dp-acl.pdf",
+    "page": 0
+  },
+  {
+    "slug": "spear-demo-emnlp",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\spear-demo-emnlp.pdf",
+    "page": 1,
+    "caption": [
+      221.6810760498047,
+      248.21994018554688,
+      373.5983581542969,
+      260.2254638671875
+    ],
+    "text": "Figure 1: Flow of the SPEAR library."
+  },
+  {
+    "slug": "t-clip",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\t-clip.pdf",
+    "page": 1,
+    "caption": [
+      72.0,
+      276.3598937988281,
+      540.2224731445312,
+      358.2374267578125
+    ],
+    "text": "Figure 1: The thermal perception gap in off-the-shelf CLIP. Recall drops sharply across all K when an\noff-the-shelf, RGB-trained CLIP is given thermal rather than RGB input, with the model and the captions\nunchanged. Recall@K for image-to-text (left) and text-to-image (right) retrieval on the KAIST (Hwang\net al., 2015) test set; blue and red differ only in input modality, so their separation (shaded band) isolates\nthe cost of the modality shift. Thermal recall is 6.3\u00d7 to 2.7\u00d7 lower than RGB across K for image-to-text,\nand 10.0\u00d7 to 3.4\u00d7 for text-to-image. T-CLIP (green, \u00a74) recovers thermal retrieval, exceeding RGB-trained\nCLIP at every K. Numerical values in Table 18."
+  },
+  {
+    "slug": "tail-starai",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\tail-starai.pdf",
+    "page": 2,
+    "caption": [
+      72.0,
+      186.9684600830078,
+      525.547119140625,
+      208.88705444335938
+    ],
+    "text": "Figure 1: The current word is checked for the similarity with positive and the negative dictionary in marathi along\nwith the vicinity words as shown in dotted box."
+  },
+  {
+    "slug": "temples-demo",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\temples-demo.pdf",
+    "page": 0,
+    "caption": [
+      306.6169738769531,
+      356.16302490234375,
+      527.4532470703125,
+      433.6675109863281
+    ],
+    "text": "Figure 1: Sample descriptions (posts) from YouTube\nvideos on various temples.\nIrrelevant posts are\nsnippets which cannot be associated with any temple,\nwhereas the relevant posts are about Giriraj Dham,\nAmmachiveedu Muhurthi,\nShivalokathyagar and\nGorakhnath temples respectively."
+  },
+  {
+    "slug": "thermal-semantics-wacv",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\thermal-semantics-wacv.pdf",
+    "page": 0,
+    "caption": [
+      58.5,
+      353.22509765625,
+      553.4990234375,
+      417.06732177734375
+    ],
+    "text": "Figure 1. The Impact of Emissivity Priors on Thermal Synthesis. We investigate whether emissivity priors, provided as segmentation\nmaps, enhance thermal image generation from RGB. Contrary to expectations, our analysis reveals that a baseline model (RGB2Thermal)\n[15] trained solely on RGB data produces high-fidelity thermal estimates consistent with the ground truth (GT). Introducing auxiliary\nsemantic guidance (RGBSegMap2Thermal), however, disrupts the synthesis process, introducing artifacts and reducing fidelity, as high-\nlighted in the red boxes. This counterintuitive result demonstrates that RGB context alone provides robust cues for thermal estimation,\nwhile segmentation priors can impair performance and model robustness."
+  },
+  {
+    "slug": "udaan-cods",
+    "pdf": "C:\\Users\\aymaheshwari\\Downloads\\ayushbits.github.io\\tmp\\pdfs\\udaan-cods.pdf",
+    "page": 1,
+    "caption": [
+      147.14300537109375,
+      357.6553649902344,
+      464.8584899902344,
+      366.62176513671875
+    ],
+    "text": "Figure 1: Screenshot of the UDAAN tool with highlights about its key features."
+  }
+]

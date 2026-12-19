@@ -20,7 +20,7 @@
   {{ $summary = $item.Summary }}
 {{ end }}
 
-<div class="card-simple view-card">
+<div class="card-simple view-card{{ if eq $item.Type "publication" }} publication-card{{ end }}">
 
   {{ if eq $item.Type "event" }}
   <div class="article-metadata">
@@ -45,13 +45,21 @@
   {{ $anchor := $item.Params.image.focal_point | default "Smart" }}
   {{ with $resource }}
     {{ $image := .Fill (printf "808x455 %s" $anchor) }}
+    {{ if eq $item.Type "publication" }}
+      {{ $image = .Fit "808x455" }}
+    {{ end }}
     {{/* Skip webp conversion */}}
     <a href="{{ $link }}" {{ $target | safeHTMLAttr }}>
-      <div class="img-hover-zoom">
+      <div class="{{ if eq $item.Type "publication" }}publication-card-image{{ else }}img-hover-zoom{{ end }}">
         <img src="{{ $image.RelPermalink }}" height="{{ $image.Height }}" width="{{ $image.Width }}"
-            class="article-banner" alt="{{ $item.Title }}" loading="lazy">
+            class="article-banner" alt="{{ $item.Params.image.alt_text | default $item.Title }}" loading="lazy">
       </div>
     </a>
+    {{ if eq $item.Type "publication" }}
+      {{ with $item.Params.image.caption }}
+        <div class="publication-figure-caption">{{ . | markdownify }}</div>
+      {{ end }}
+    {{ end }}
   {{end}}
 
   <div class="section-subheading article-title mb-1 mt-3">

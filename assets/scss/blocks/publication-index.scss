@@ -3,3 +3,90 @@
   font-variant-numeric: tabular-nums;
   text-align: right;
 }
+
+.publication-details {
+  min-width: 0;
+}
+
+.publication-thumbnail {
+  display: flex;
+  flex: 0 0 180px;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  margin: 0 0 1rem 1.25rem;
+  padding: 0.35rem;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+
+  img {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 120px;
+  }
+}
+
+.publication-card-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 808 / 455;
+  padding: 0.5rem;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+
+  .article-banner {
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+}
+
+.publication-figure-caption {
+  margin-top: 0.35rem;
+  font-size: 0.7rem;
+  line-height: 1.4;
+  opacity: 0.8;
+}
+
+// Keep source captions below figures so they cannot obscure diagram labels.
+.pub .featured-image-wrapper {
+  max-height: none !important;
+
+  .article-header-caption {
+    display: block;
+    position: static;
+    padding: 0.5rem 0;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  #container-publications .publication-row {
+    flex-wrap: wrap;
+  }
+
+  #container-publications .publication-number {
+    flex-basis: 1.5rem;
+  }
+
+  #container-publications .publication-details {
+    flex-basis: calc(100% - 2.5rem);
+  }
+
+  .publication-thumbnail {
+    margin-left: 2.5rem;
+  }
+}

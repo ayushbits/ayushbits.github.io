@@ -77,4 +77,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](/publication/rep_learning/rep_learning.pdf)."
+  alt_text: "Adversarial framework combining graph structure and content representations"
+  source_pdf: "/publication/rep_learning/rep_learning.pdf"
+  source_page: 2
+  source_figure: 1
+
 ---

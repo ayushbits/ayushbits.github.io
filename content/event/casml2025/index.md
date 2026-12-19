@@ -19,6 +19,8 @@ tags: [LLM, NVIDIA, GPU, Deep Learning, AI]
 
 # Is this a featured talk? (true/false)
 featured: true
+image:
+  alt_text: 'CASML 2025 Day 2 poster for the hands-on NVIDIA LLM development workshop at IISc Bangalore, featuring Ayush Maheshwari and Manish Modani'
 
 links:
 url_code: ''

@@ -30,6 +30,15 @@ links:
     url: 'https://openreview.net/forum?id=vlzqdDvDcu'
   - name: arXiv preprint
     url: 'https://arxiv.org/abs/2606.00673'
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 4 from the [paper](https://arxiv.org/pdf/2606.00673)."
+  alt_text: "T-CLIP training pipeline with separate global and fine-grained thermal LoRA branches"
+  source_pdf: "https://arxiv.org/pdf/2606.00673"
+  source_page: 9
+  source_figure: 4
+
 ---
 
 Published in **Transactions on Machine Learning Research (TMLR)**.

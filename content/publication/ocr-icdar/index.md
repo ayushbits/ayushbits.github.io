@@ -77,4 +77,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](/publication/ocr-icdar/ocr-icdar.pdf)."
+  alt_text: "License plate recognition examples in road scenes with varied scales and orientations"
+  source_pdf: "/publication/ocr-icdar/ocr-icdar.pdf"
+  source_page: 1
+  source_figure: 1
+
 ---

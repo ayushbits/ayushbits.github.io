@@ -76,4 +76,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](/publication/dyngan/dyngan.pdf)."
+  alt_text: "DynGAN and DynGAN-LSTM architectures for dynamic graph embeddings"
+  source_pdf: "/publication/dyngan/dyngan.pdf"
+  source_page: 2
+  source_figure: 1
+
 ---

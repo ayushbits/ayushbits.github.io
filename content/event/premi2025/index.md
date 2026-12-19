@@ -20,6 +20,9 @@ tags: [Mamba, SSM, State Space Models, Transformers, Deep Learning, Sequence Mod
 
 # Is this a featured talk? (true/false)
 featured: true
+image:
+  placement: 2
+  alt_text: 'Ayush Maheshwari speaking at the IIT Delhi podium beside his Mamba and state space models title slide at PReMI 2025'
 
 links:
   - name: Industry program

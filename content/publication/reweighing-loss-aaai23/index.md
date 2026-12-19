@@ -40,7 +40,7 @@ summary: '**TL;DR:** AMAL learns instance-specific weights using meta-learning t
 tags: []
 
 # Display this page in the Featured widget?
-featured: true
+featured: false
 
 # Custom links (uncomment lines below)
 # links:
@@ -77,6 +77,15 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 5 from the [paper](https://arxiv.org/pdf/2202.03250)."
+  alt_text: "AMAL flowchart alternating model training and adaptive loss mixing"
+  source_pdf: "https://arxiv.org/pdf/2202.03250"
+  source_page: 10
+  source_figure: 5
+
 ---
 
 

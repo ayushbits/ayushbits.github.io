@@ -77,4 +77,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](https://arxiv.org/pdf/2104.04998)."
+  alt_text: "Comparison of sentence parse trees produced by two models"
+  source_pdf: "https://arxiv.org/pdf/2104.04998"
+  source_page: 1
+  source_figure: 1
+
 ---

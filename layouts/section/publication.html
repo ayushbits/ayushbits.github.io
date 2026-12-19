@@ -70,11 +70,20 @@
             {{ $type = index . 0 }}
           {{ end }}
           <li class="grid-sizer col-lg-12 isotope-item pubtype-{{ $type }} year-{{ $item.Date.Format "2006" }}">
-            <div class="d-flex">
+            <div class="d-flex publication-row">
               <span class="publication-number mr-3">{{ add $index 1 }}.</span>
-              <div class="flex-grow-1">
+              <div class="flex-grow-1 publication-details">
                 {{ partial "functions/render_view" (dict "page" $ "item" $item "view" ($.Params.view | default "compact") "index" $index) }}
               </div>
+              {{ if eq ($.Params.view | default "compact") 4 }}
+                {{ with partial "wowchemy-core/functions/get_featured_image.html" $item }}
+                  {{ $image := .Fit "360x240" }}
+                  <a class="publication-thumbnail" href="{{ $item.RelPermalink }}">
+                    <img src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}"
+                         alt="{{ $item.Params.image.alt_text | default $item.Title }}" loading="lazy">
+                  </a>
+                {{ end }}
+              {{ end }}
             </div>
           </li>
         {{ end }}

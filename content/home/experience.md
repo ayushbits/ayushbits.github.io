@@ -29,14 +29,13 @@ experience:
     location: Gurugram
     date_start: '2024-10-14'
     description: |2-
-      Part of NVIDIA AI Technology Center (NVAITC) India, driving research engagements and strategic collaborations.
+      I work with the NVIDIA AI Technology Center (NVAITC) India on pretraining and post-training multilingual and domain-specific foundation models.
 
-      Responsibilities include:
-      * Leading enterprise AI solution architecture and deployment strategies
-      * Collaborating with academic and research institutions on cutting-edge AI projects
-      * Providing technical expertise on NVIDIA GPU acceleration, large language models, and AI infrastructure
-      * Architecting scalable AI solutions for diverse industry verticals
-      * Mentoring teams on best practices for AI/ML model development and deployment
+      * Validate GPU infrastructure for LLM training and develop pretraining workflows with **NeMo Megatron Bridge**.
+      * Curate training datasets with **NeMo Curator** and generate synthetic data with **NeMo Data Designer**.
+      * Collaborate with academic and scientific teams on foundation models and AI for Science, including geospatial modeling and air quality forecasting.
+      * Design scalable GPU infrastructure and deployment workflows for enterprise AI.
+      * Mentor teams on model development and deployment.
 
   - title: Adjunct Faculty
     company: IIT Kharagpur
@@ -59,11 +58,10 @@ experience:
     date_start: '2023-09-01'
     date_end: '2024-09-30'
     description: |2-
-      1. Led a team of 5 people to build Indic-large language models from scratch.
-      2. Developing data collection & processing pipelines for training and evaluation.
-      3. Training of tokenizer and designing model training architecture.
-      4. Training the model on large Intel Gaudi-2 cluster.
-      5. Instruction tuning and preference training of the pre-trained models.
+      * Led a five-person team building Indic LLMs from scratch.
+      * Built data collection and processing pipelines for training and evaluation.
+      * Trained the tokenizer, designed the training architecture, and pretrained models on an Intel Gaudi 2 cluster.
+      * Post-trained models through instruction tuning and preference training.
 
   - title: Research Intern
     company: Adobe Research

@@ -80,4 +80,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](https://aclanthology.org/2025.findings-naacl.359.pdf)."
+  alt_text: "ARISE loop combining synthetic data generation and rule induction"
+  source_pdf: "https://aclanthology.org/2025.findings-naacl.359.pdf"
+  source_page: 1
+  source_figure: 1
+
 ---

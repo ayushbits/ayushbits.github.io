@@ -8,6 +8,9 @@ date: '2026-09-13'
 all_day: true
 tags: [AI, NVIDIA]
 featured: true
+image:
+  placement: 2
+  alt_text: 'Ayush Maheshwari speaking at the podium at National AI Manthan 2.0 in Kanpur'
 links:
   - name: Summit schedule
     url: https://aimanthan2.csjmu.ac.in/schedule-pdf

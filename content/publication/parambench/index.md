@@ -76,4 +76,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](https://arxiv.org/pdf/2508.16185)."
+  alt_text: "Average model accuracy on ParamBench grouped by model size"
+  source_pdf: "https://arxiv.org/pdf/2508.16185"
+  source_page: 2
+  source_figure: 1
+
 ---

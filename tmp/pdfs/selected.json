@@ -1,0 +1,266 @@
+[
+  {
+    "slug": "aggregate-lf-acl",
+    "page": 2,
+    "figure": 1,
+    "crop": [
+      304,
+      68,
+      528,
+      226
+    ],
+    "alt": "WISDOM workflow for inducing and aggregating labeling functions"
+  },
+  {
+    "slug": "dyngan",
+    "page": 2,
+    "figure": 1,
+    "crop": [
+      95,
+      392,
+      510,
+      525
+    ],
+    "alt": "DynGAN and DynGAN-LSTM architectures for dynamic graph embeddings"
+  },
+  {
+    "slug": "eigen-ml4health",
+    "page": 2,
+    "figure": 1,
+    "crop": [
+      72,
+      88,
+      540,
+      389
+    ],
+    "alt": "Expert-defined labeling functions for receipts and medical reports"
+  },
+  {
+    "slug": "elec-pune",
+    "page": 11,
+    "figure": 1,
+    "crop": [
+      72,
+      319,
+      552,
+      589
+    ],
+    "alt": "Seasonal electricity demand and apparent temperature in four Pune divisions"
+  },
+  {
+    "slug": "emnlp-dictdis",
+    "page": 4,
+    "figure": 3,
+    "crop": [
+      70,
+      68,
+      526,
+      303
+    ],
+    "alt": "DictDis decoder with a gating mechanism for dictionary constraints"
+  },
+  {
+    "slug": "fair_lfs_induction",
+    "page": 2,
+    "figure": 1,
+    "crop": [
+      70,
+      68,
+      527,
+      240
+    ],
+    "alt": "FAIR pipeline from candidate rule generation to semi-supervised aggregation"
+  },
+  {
+    "slug": "indicparam",
+    "page": 2,
+    "figure": 1,
+    "crop": [
+      70,
+      68,
+      526,
+      307
+    ],
+    "alt": "Average model accuracy across the languages in IndicParam"
+  },
+  {
+    "slug": "joint_learning_hyperbolic",
+    "page": 13,
+    "figure": 5,
+    "crop": [
+      72,
+      68,
+      526,
+      146
+    ],
+    "alt": "Hidden label hierarchy used in the synthetic experiment"
+  },
+  {
+    "slug": "lexgen-acl",
+    "page": 3,
+    "figure": 1,
+    "crop": [
+      70,
+      68,
+      526,
+      380
+    ],
+    "alt": "LexGen encoder-decoder architecture with domain routing layers"
+  },
+  {
+    "slug": "naacl-arise",
+    "page": 1,
+    "figure": 1,
+    "crop": [
+      306,
+      300,
+      526,
+      539
+    ],
+    "alt": "ARISE loop combining synthetic data generation and rule induction"
+  },
+  {
+    "slug": "ocr-icdar",
+    "page": 1,
+    "figure": 1,
+    "crop": [
+      312,
+      203,
+      563,
+      369
+    ],
+    "alt": "License plate recognition examples in road scenes with varied scales and orientations"
+  },
+  {
+    "slug": "ocr-sanskrit-emnlp",
+    "page": 1,
+    "figure": 1,
+    "crop": [
+      306,
+      206,
+      526,
+      377
+    ],
+    "alt": "Scanned Sanskrit text samples from the post-OCR correction dataset"
+  },
+  {
+    "slug": "parambench",
+    "page": 2,
+    "figure": 1,
+    "crop": [
+      70,
+      68,
+      526,
+      337
+    ],
+    "alt": "Average model accuracy on ParamBench grouped by model size"
+  },
+  {
+    "slug": "parsetree-ijcnn",
+    "page": 1,
+    "figure": 1,
+    "crop": [
+      307,
+      207,
+      575,
+      341
+    ],
+    "alt": "Comparison of sentence parse trees produced by two models"
+  },
+  {
+    "slug": "rep_learning",
+    "page": 2,
+    "figure": 1,
+    "crop": [
+      300,
+      68,
+      545,
+      240
+    ],
+    "alt": "Adversarial framework combining graph structure and content representations"
+  },
+  {
+    "slug": "reweighing-loss-aaai23",
+    "page": 10,
+    "figure": 5,
+    "crop": [
+      80,
+      80,
+      525,
+      241
+    ],
+    "alt": "AMAL flowchart alternating model training and adaptive loss mixing"
+  },
+  {
+    "slug": "rules-short-acl",
+    "page": 2,
+    "figure": 1,
+    "crop": [
+      72,
+      68,
+      292,
+      209
+    ],
+    "alt": "Rule-augmented parsing diagram for the sentence The cat sat"
+  },
+  {
+    "slug": "spear-demo-emnlp",
+    "page": 2,
+    "figure": 1,
+    "crop": [
+      70,
+      68,
+      526,
+      244
+    ],
+    "alt": "SPEAR library flow from labeling functions to label aggregation"
+  },
+  {
+    "slug": "t-clip",
+    "page": 9,
+    "figure": 4,
+    "crop": [
+      72,
+      68,
+      541,
+      291
+    ],
+    "alt": "T-CLIP training pipeline with separate global and fine-grained thermal LoRA branches"
+  },
+  {
+    "slug": "tail-starai",
+    "page": 3,
+    "figure": 1,
+    "crop": [
+      68,
+      60,
+      530,
+      183
+    ],
+    "alt": "Rule-based Marathi event extraction using positive and negative dictionaries"
+  },
+  {
+    "slug": "temples-demo",
+    "page": 5,
+    "figure": 4,
+    "crop": [
+      72,
+      68,
+      526,
+      286
+    ],
+    "alt": "Temple search interface with clustered snippets and location disambiguation"
+  },
+  {
+    "slug": "thermal-semantics-wacv",
+    "page": 1,
+    "figure": 1,
+    "crop": [
+      58,
+      247,
+      554,
+      349
+    ],
+    "alt": "RGB scene, segmentation map, and generated thermal image comparisons"
+  }
+]

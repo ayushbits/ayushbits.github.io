@@ -39,7 +39,7 @@ summary: '**TL;DR:** DictDis disambiguates between multiple dictionary candidate
 tags: []
 
 # Display this page in the Featured widget?
-featured: true
+featured: false
 
 # Custom links (uncomment lines below)
 # links:
@@ -76,4 +76,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 3 from the [paper](https://aclanthology.org/2024.findings-emnlp.643.pdf)."
+  alt_text: "DictDis decoder with a gating mechanism for dictionary constraints"
+  source_pdf: "https://aclanthology.org/2024.findings-emnlp.643.pdf"
+  source_page: 4
+  source_figure: 3
+
 ---

@@ -76,4 +76,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](https://aclanthology.org/2026.emnlp-main.250.pdf)."
+  alt_text: "Average model accuracy across the languages in IndicParam"
+  source_pdf: "https://aclanthology.org/2026.emnlp-main.250.pdf"
+  source_page: 2
+  source_figure: 1
+
 ---

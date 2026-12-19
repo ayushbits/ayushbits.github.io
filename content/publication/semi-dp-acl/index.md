@@ -40,7 +40,7 @@ summary: '**TL;DR:** SPEAR combines semi-supervised learning with data programmi
 tags: []
 
 # Display this page in the Featured widget?
-featured: true
+featured: false
 
 # Custom links (uncomment lines below)
 # links:

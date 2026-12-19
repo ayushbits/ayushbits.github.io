@@ -81,4 +81,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](https://aclanthology.org/2025.acl-long.365.pdf)."
+  alt_text: "LexGen encoder-decoder architecture with domain routing layers"
+  source_pdf: "https://aclanthology.org/2025.acl-long.365.pdf"
+  source_page: 3
+  source_figure: 1
+
 ---

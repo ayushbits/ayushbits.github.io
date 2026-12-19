@@ -77,4 +77,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 4 from the [paper](https://aclanthology.org/N18-5010.pdf)."
+  alt_text: "Temple search interface with clustered snippets and location disambiguation"
+  source_pdf: "https://aclanthology.org/N18-5010.pdf"
+  source_page: 5
+  source_figure: 4
+
 ---

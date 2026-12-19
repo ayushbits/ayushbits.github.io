@@ -78,4 +78,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](https://arxiv.org/pdf/1908.08570.pdf)."
+  alt_text: "Seasonal electricity demand and apparent temperature in four Pune divisions"
+  source_pdf: "https://arxiv.org/pdf/1908.08570.pdf"
+  source_page: 11
+  source_figure: 1
+
 ---

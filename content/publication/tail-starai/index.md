@@ -78,4 +78,13 @@ url_slides: ''
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](https://arxiv.org/pdf/1908.07018.pdf)."
+  alt_text: "Rule-based Marathi event extraction using positive and negative dictionaries"
+  source_pdf: "https://arxiv.org/pdf/1908.07018.pdf"
+  source_page: 3
+  source_figure: 1
+
 ---

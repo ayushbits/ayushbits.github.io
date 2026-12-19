@@ -81,4 +81,13 @@ url_project: 'https://www.decile.org'
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 # slides: example
+
+# Original paper figure; source page and figure recorded for attribution.
+image:
+  caption: "Figure 1 from the [paper](https://aclanthology.org/2022.emnlp-demos.12.pdf)."
+  alt_text: "SPEAR library flow from labeling functions to label aggregation"
+  source_pdf: "https://aclanthology.org/2022.emnlp-demos.12.pdf"
+  source_page: 2
+  source_figure: 1
+
 ---

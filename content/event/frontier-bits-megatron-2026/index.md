@@ -8,6 +8,8 @@ date: '2026-07-29T20:00:00+05:30'
 date_end: '2026-07-29T21:00:00+05:30'
 tags: [LLM, Distributed Training, NVIDIA]
 featured: true
+image:
+  alt_text: 'Ayush Maheshwari speaking to the Frontier Bits audience beside an NVIDIA Megatron slide'
 ---
 
 I led a technical session on NVIDIA Megatron at Frontier Bits, hosted by Soket AI Labs in collaboration with Women in Product India. We discussed data preparation, pretraining, and post-training, as well as how tensor, pipeline, context, and expert parallelism divide the training workload across accelerators.
