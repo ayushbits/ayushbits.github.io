@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Events | Ayush Maheshwari</title>
+    <link>https://ayushbits.github.io/event/</link>
+      <atom:link href="https://ayushbits.github.io/event/index.xml" rel="self" type="application/rss+xml" />
+    <description>Events</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://ayushbits.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
+      <title>Events</title>
+      <link>https://ayushbits.github.io/event/</link>
+    </image>
+    
+    <item>
+      <title>Agentic AI Workshop 2026 at IIT Delhi</title>
+      <link>https://ayushbits.github.io/talk/agentic-ai-workshop-2026-at-iit-delhi/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ayushbits.github.io/talk/agentic-ai-workshop-2026-at-iit-delhi/</guid>
+      <description>&lt;p&gt;I took part in two sessions at the Agentic AI Workshop, hosted by IIT Delhi’s Yardi School of Artificial Intelligence.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;December 14, 3:00–3:30 p.m. IST&lt;/strong&gt; — Delivered a talk on the &lt;strong&gt;NVIDIA Nemotron model family&lt;/strong&gt; at the vLLM Inference Meetup, the workshop pre-event.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;December 16, 2:30–4:00 p.m. IST&lt;/strong&gt; — Moderated &lt;strong&gt;The Rise of Autonomous Agentic AI&lt;/strong&gt;, a panel on how research translates into real-world applications.&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>AQBENCH Poster at NeurIPS 2026</title>
+      <link>https://ayushbits.github.io/talk/aqbench-poster-at-neurips-2026/</link>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +1100</pubDate>
+      <guid>https://ayushbits.github.io/talk/aqbench-poster-at-neurips-2026/</guid>
+      <description>&lt;p&gt;I presented &lt;strong&gt;AQBENCH: Benchmarking Neural Surrogates for Air Quality Forecasting&lt;/strong&gt; in the Evaluations and Datasets track at NeurIPS 2026. The benchmark evaluates neural models on long-horizon air quality forecasting, pollution threshold exceedances, and extreme pollution episodes.&lt;/p&gt;
+&lt;p&gt;The poster was part of Sydney Poster Session 2 on December 8, from 6 to 9 p.m. AEDT, at board S2809. &lt;a href=&#34;https://ayushbits.github.io/publication/aqbench/&#34;&gt;Read the paper&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>National AI Manthan 2.0 at CSJMU Kanpur</title>
+      <link>https://ayushbits.github.io/talk/national-ai-manthan-2.0-at-csjmu-kanpur/</link>
+      <pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://ayushbits.github.io/talk/national-ai-manthan-2.0-at-csjmu-kanpur/</guid>
+      <description>&lt;p&gt;I spoke in the general track at National AI Manthan 2.0 on how to accelerate AI research, innovation, and talent development. The session was held at VRLB Auditorium on September 13, the second day of the summit.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Frontier Bits: Distributed LLM Training with NVIDIA Megatron</title>
+      <link>https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/</link>
+      <pubDate>Wed, 29 Jul 2026 20:00:00 +0530</pubDate>
+      <guid>https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/</guid>
+      <description>&lt;p&gt;I led a technical session on NVIDIA Megatron at Frontier Bits, hosted by Soket AI Labs in collaboration with Women in Product India. We discussed data preparation, pretraining, and post-training, as well as how tensor, pipeline, context, and expert parallelism divide the training workload across accelerators.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>PReMI 2025 Industry Talk: Beyond Transformers, Mamba and State Space Models</title>
+      <link>https://ayushbits.github.io/talk/tutorial-at-premi-2025-beyond-transformers-deep-dive-into-mamba-and-ssms/</link>
+      <pubDate>Fri, 12 Dec 2025 18:45:00 +0530</pubDate>
+      <guid>https://ayushbits.github.io/talk/tutorial-at-premi-2025-beyond-transformers-deep-dive-into-mamba-and-ssms/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Beyond Transformers: A Deep Dive into Mamba and State Space Models&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Presented to 100+ attendees at the 11th International Conference on Pattern Recognition and Machine Intelligence (PReMI 2025), IIT Delhi.&lt;/p&gt;
+&lt;p&gt;The talk covered:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;State Space Models (SSMs) fundamentals and evolution&lt;/li&gt;
+&lt;li&gt;Mamba architecture - a linear-time sequence modeling alternative to transformers&lt;/li&gt;
+&lt;li&gt;Selective state spaces and their advantages&lt;/li&gt;
+&lt;li&gt;Comparison of SSMs vs Transformers for various sequence modeling tasks&lt;/li&gt;
+&lt;li&gt;Nemotron Nanov3&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;PReMI 2025 brought together researchers and practitioners in pattern recognition, machine intelligence, and related fields from across the globe.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Conference Date:&lt;/strong&gt; December 11-14, 2025
+&lt;strong&gt;Industry talk:&lt;/strong&gt; December 12, 2025 at 6:45 p.m. IST, Seminar Hall&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>CASML 2025 - LLM Development Workshop at IISc Bangalore</title>
+      <link>https://ayushbits.github.io/talk/casml-2025-llm-development-workshop-at-iisc-bangalore/</link>
+      <pubDate>Tue, 09 Dec 2025 14:00:00 +0530</pubDate>
+      <guid>https://ayushbits.github.io/talk/casml-2025-llm-development-workshop-at-iisc-bangalore/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;IndiaAI Official Pre-Summit Event for AI Impact Summit 2026&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Day 2 hands-on technical workshop in collaboration with NVIDIA, covering:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;End-to-end LLM development workflows&lt;/li&gt;
+&lt;li&gt;Optimizing and deploying models on NVIDIA GPUs&lt;/li&gt;
+&lt;li&gt;GPU-based training and efficient model serving&lt;/li&gt;
+&lt;li&gt;Architecture insights &amp;amp; mixed-precision training techniques&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Co-presented with Dr. Manish Modani and the NVIDIA NVAITC team to 150+ attendees.&lt;/p&gt;
+&lt;p&gt;Built for AI developers, researchers, and engineers eager to scale their models with cutting-edge compute infrastructure.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>C-DAC &amp; NVIDIA Foundational Models Lecture Series</title>
+      <link>https://ayushbits.github.io/talk/c-dac-nvidia-foundational-models-lecture-series/</link>
+      <pubDate>Sun, 15 Dec 2024 10:00:00 +0000</pubDate>
+      <guid>https://ayushbits.github.io/talk/c-dac-nvidia-foundational-models-lecture-series/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Lecture Series on Foundational Models Development - Collaboration with C-DAC&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Multi-session hands-on workshop series covering the complete foundational models (FMs) development lifecycle. Attended by 1000+ participants across research labs, academia and industry.
+List of sessions delivered by me.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Series Topics:&lt;/strong&gt;&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Cluster Health Check using NCCL and MLPerf Benchmarks&lt;/li&gt;
+&lt;li&gt;Large-scale data curation&lt;/li&gt;
+&lt;li&gt;Distributed and stable training&lt;/li&gt;
+&lt;li&gt;Deploying Foundational Models: Challenges and Best Practices&lt;/li&gt;
+&lt;li&gt;Post-training and Evaluation&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;This series brings cutting-edge foundational model development to practitioners and researchers across India.&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Workshop Presentation at NASSCOM NTLF 2024 - Building Indian Language Foundation Models</title>
+      <link>https://ayushbits.github.io/talk/workshop-presentation-at-nasscom-nltf-2024-building-indian-language-foundation-models/</link>
+      <pubDate>Tue, 20 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>https://ayushbits.github.io/talk/workshop-presentation-at-nasscom-nltf-2024-building-indian-language-foundation-models/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Workshop: Building Indian Language Foundation Models&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Presented at the NASSCOM Technology and Leadership Forum (NTLF 2024), held in Mumbai on February 20?21, 2024.&lt;/p&gt;
+&lt;h2 id=&#34;presentation-overview&#34;&gt;Presentation Overview&lt;/h2&gt;
+&lt;p&gt;Shared insights and technical approaches from building large-scale foundation models specifically designed for Indian languages, addressing the unique challenges of linguistic diversity in India.&lt;/p&gt;
+&lt;h2 id=&#34;key-topics-covered&#34;&gt;Key Topics Covered:&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;1. Data Collection &amp;amp; Processing:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Large-scale multilingual data curation strategies&lt;/li&gt;
+&lt;li&gt;Quality control for diverse Indian language data&lt;/li&gt;
+&lt;li&gt;Handling code-mixing and transliteration challenges&lt;/li&gt;
+&lt;li&gt;Building evaluation datasets for low-resource languages&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;2. Model Architecture &amp;amp; Training:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Tokenizer design for morphologically rich Indian languages&lt;/li&gt;
+&lt;li&gt;Training architecture for multilingual models&lt;/li&gt;
+&lt;li&gt;Distributed training on large accelerator clusters&lt;/li&gt;
+&lt;li&gt;Optimization techniques for efficient training&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;3. Model Tuning &amp;amp; Deployment:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Instruction tuning approaches&lt;/li&gt;
+&lt;li&gt;Preference training for alignment&lt;/li&gt;
+&lt;li&gt;Deployment considerations for production systems&lt;/li&gt;
+&lt;li&gt;Performance evaluation across language families&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;4. Real-world Impact:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Applications in education, government services, and content creation&lt;/li&gt;
+&lt;li&gt;Bridging the digital divide through vernacular AI&lt;/li&gt;
+&lt;li&gt;Democratizing access to AI technology across India&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;context&#34;&gt;Context&lt;/h2&gt;
+&lt;p&gt;This work was conducted while leading a team of 5 researchers building Indic large language models from scratch, combining technical innovation with practical deployment considerations for India&amp;rsquo;s multilingual landscape.&lt;/p&gt;
+&lt;p&gt;The presentation contributed to NASSCOM&amp;rsquo;s vision of positioning India as a global AI powerhouse.&lt;/p&gt;
+&lt;!-- 
+
+&lt;div class=&#34;alert alert-note&#34;&gt;
+  &lt;div&gt;
+    Click on the &lt;strong&gt;Slides&lt;/strong&gt; button above to view the built-in slides feature.
+  &lt;/div&gt;
+&lt;/div&gt;
+
+
+Slides can be added in a few ways:
+
+- **Create** slides using Wowchemy&#39;s [_Slides_](https://wowchemy.com/docs/managing-content/#create-slides) feature and link using `slides` parameter in the front matter of the talk file
+- **Upload** an existing slide deck to `static/` and link using `url_slides` parameter in the front matter of the talk file
+- **Embed** your slides (e.g. Google Slides) or presentation video on this page using [shortcodes](https://wowchemy.com/docs/writing-markdown-latex/).
+
+Further event details, including [page elements](https://wowchemy.com/docs/writing-markdown-latex/) such as image galleries, can be added to the body of this page. --&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Invited Tutorial at EDM 2023 - Data Efficient Machine Learning for Educational Content Creation</title>
+      <link>https://ayushbits.github.io/talk/invited-tutorial-at-edm-2023-data-efficient-machine-learning-for-educational-content-creation/</link>
+      <pubDate>Fri, 14 Jul 2023 15:30:00 +0530</pubDate>
+      <guid>https://ayushbits.github.io/talk/invited-tutorial-at-edm-2023-data-efficient-machine-learning-for-educational-content-creation/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Invited Tutorial: Data Efficient Machine Learning for Educational Content Creation&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Co-presented with Prof. Ganesh Ramakrishnan at the 16th International Conference on Educational Data Mining (EDM 2023), IISc Bangalore.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://educationaldatamining.org/edm2023/conference-schedule/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Conference schedule&lt;/a&gt;: July 14, 2023, 3:30?5:00 p.m. and 5:15?6:45 p.m. IST in Hall A.&lt;/p&gt;
+&lt;h2 id=&#34;tutorial-overview&#34;&gt;Tutorial Overview&lt;/h2&gt;
+&lt;p&gt;This half-day tutorial showcased practical applications of machine learning in education, specifically focusing on neural machine translation (NMT) for making educational content accessible across multilingual societies.&lt;/p&gt;
+&lt;h2 id=&#34;key-topics-covered&#34;&gt;Key Topics Covered:&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Data-efficient NMT techniques&lt;/strong&gt; for low-resource educational content&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Domain-specific translation challenges&lt;/strong&gt; in technical/higher education textbooks&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;UDAAN translation ecosystem&lt;/strong&gt; - our production system that has:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Translated 100+ diploma and engineering books&lt;/li&gt;
+&lt;li&gt;Supported 11+ Indian languages&lt;/li&gt;
+&lt;li&gt;Empowered 100+ professional translators&lt;/li&gt;
+&lt;li&gt;Received Presidential recognition&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Lexicon adherence&lt;/strong&gt; and terminology consistency in technical translation&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Post-editing workflows&lt;/strong&gt; and human-in-the-loop systems&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Real-world deployment insights&lt;/strong&gt; from large-scale educational content translation&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;impact&#34;&gt;Impact&lt;/h2&gt;
+&lt;p&gt;The UDAAN project demonstrates how ML can bridge language barriers in education, enabling access to technical knowledge for millions of students across India. This work received the &lt;strong&gt;Best Paper Award at CODS-COMAD 2023&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;Tutorial materials and insights from translating hundreds of technical books across diverse Indian languages.&lt;/p&gt;
+&lt;!-- 
+
+&lt;div class=&#34;alert alert-note&#34;&gt;
+  &lt;div&gt;
+    Click on the &lt;strong&gt;Slides&lt;/strong&gt; button above to view the built-in slides feature.
+  &lt;/div&gt;
+&lt;/div&gt;
+
+
+Slides can be added in a few ways:
+
+- **Create** slides using Wowchemy&#39;s [_Slides_](https://wowchemy.com/docs/managing-content/#create-slides) feature and link using `slides` parameter in the front matter of the talk file
+- **Upload** an existing slide deck to `static/` and link using `url_slides` parameter in the front matter of the talk file
+- **Embed** your slides (e.g. Google Slides) or presentation video on this page using [shortcodes](https://wowchemy.com/docs/writing-markdown-latex/).
+
+Further event details, including [page elements](https://wowchemy.com/docs/writing-markdown-latex/) such as image galleries, can be added to the body of this page. --&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>Paper Presentations at EMNLP 2022 - Post-OCR Correction and Data Programming</title>
+      <link>https://ayushbits.github.io/talk/paper-presentations-at-emnlp-2022-post-ocr-correction-and-data-programming/</link>
+      <pubDate>Tue, 06 Dec 2022 13:00:00 +0000</pubDate>
+      <guid>https://ayushbits.github.io/talk/paper-presentations-at-emnlp-2022-post-ocr-correction-and-data-programming/</guid>
+      <description>&lt;p&gt;&lt;strong&gt;Presented Two Papers at EMNLP 2022&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Attended the 2022 Conference on Empirical Methods in Natural Language Processing (EMNLP) in Abu Dhabi, where I presented two research papers published in EMNLP 2022 Findings.&lt;/p&gt;
+&lt;h2 id=&#34;paper-1-post-ocr-text-correction-in-sanskrit&#34;&gt;Paper 1: Post-OCR Text Correction in Sanskrit&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; &amp;ldquo;A Benchmark and Dataset for Post-OCR Text Correction in Sanskrit&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Key Contributions:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Released multi-domain benchmark with 218K sentences (1.5M words) from 30 different books&lt;/li&gt;
+&lt;li&gt;Covered diverse domains: astronomy, medicine, mathematics (texts up to 18 centuries old)&lt;/li&gt;
+&lt;li&gt;Dataset spans Sanskrit&amp;rsquo;s linguistic and stylistic diversity across 3 millennia&lt;/li&gt;
+&lt;li&gt;Best model (Byt5+SLP1) achieved 23% improvement over OCR output&lt;/li&gt;
+&lt;li&gt;Open-source dataset enabling digitization of 30 million extant Sanskrit manuscripts&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Impact:&lt;/strong&gt; Addressing the digital resource gap for Sanskrit, a classical language with massive manuscript collections.&lt;/p&gt;
+&lt;h2 id=&#34;paper-2-spear-data-programming-library&#34;&gt;Paper 2: SPEAR Data Programming Library&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Title:&lt;/strong&gt; &amp;ldquo;SPEAR: Semi-supervised Data Programming in Python&amp;rdquo; (System Demonstration)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Key Features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Open-source Python library for programmatic data labeling&lt;/li&gt;
+&lt;li&gt;Reduces manual annotation effort through weak supervision&lt;/li&gt;
+&lt;li&gt;Implements cutting-edge approaches: Snorkel, ImplyLoss, Learning to Reweight&lt;/li&gt;
+&lt;li&gt;Integrates semi-supervised learning for efficient training&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;100+ GitHub stars&lt;/strong&gt; and wide community adoption&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Impact:&lt;/strong&gt; Enabling practitioners to build training datasets efficiently without extensive manual labeling.&lt;/p&gt;
+&lt;p&gt;Both papers address critical challenges in making NLP more accessible and efficient for low-resource scenarios.&lt;/p&gt;
+&lt;!-- 
+
+&lt;div class=&#34;alert alert-note&#34;&gt;
+  &lt;div&gt;
+    Click on the &lt;strong&gt;Slides&lt;/strong&gt; button above to view the built-in slides feature.
+  &lt;/div&gt;
+&lt;/div&gt;
+
+
+Slides can be added in a few ways:
+
+- **Create** slides using Wowchemy&#39;s [_Slides_](https://wowchemy.com/docs/managing-content/#create-slides) feature and link using `slides` parameter in the front matter of the talk file
+- **Upload** an existing slide deck to `static/` and link using `url_slides` parameter in the front matter of the talk file
+- **Embed** your slides (e.g. Google Slides) or presentation video on this page using [shortcodes](https://wowchemy.com/docs/writing-markdown-latex/).
+
+Further event details, including [page elements](https://wowchemy.com/docs/writing-markdown-latex/) such as image galleries, can be added to the body of this page. --&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

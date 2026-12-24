@@ -1,0 +1,32 @@
+.post-photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+
+  figure {
+    margin: 0;
+    min-width: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border-radius: 6px;
+  }
+
+  figcaption {
+    margin-top: 0.4rem;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    text-align: center;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .post-photo-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

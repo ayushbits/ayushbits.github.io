@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Blog | Ayush Maheshwari</title><link>https://ayushbits.github.io/post/</link><atom:link href="https://ayushbits.github.io/post/index.xml" rel="self" type="application/rss+xml"/><description>Blog</description><generator>Wowchemy (https://wowchemy.com)</generator><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://ayushbits.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url><title>Blog</title><link>https://ayushbits.github.io/post/</link></image><item><title>2026: A Year in Review</title><link>https://ayushbits.github.io/post/2026-in-review/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/post/2026-in-review/</guid><description>&lt;p>If I double the number of GPUs, how much faster will my model train?&lt;/p>
+&lt;p>I spent a good part of 2026 thinking about questions like this, both at NVIDIA and while preparing lectures for the Deep Learning course at IIT Kharagpur. In one case, we could have added more GPUs and still been waiting for the same thing. The training data wasn’t arriving fast enough.&lt;/p>
+&lt;h2 id="what-i-learnt-from-training-models-at-scale">What I learnt from training models at scale&lt;/h2>
+&lt;p>At NVIDIA, I worked on distributed pretraining, mixture-of-experts models, low-precision computing and post-training with reinforcement learning. A highlight for me was contributing to &lt;a href="https://soket.ai/reports/eka-1-technical-report.pdf#page=21" target="_blank" rel="noopener">EKA-1&lt;/a>, an open-weight language model for Indian languages and English developed by Soket AI under the IndiaAI Mission.&lt;/p>
+&lt;p>&lt;strong>Benchmark the storage system too.&lt;/strong> We spent a fair amount of time running NCCL tests to measure how quickly GPUs could exchange data within and across nodes. We also used High Performance Linpack (HPL) to benchmark the cluster’s compute performance.&lt;/p>
+&lt;p>Neither test tells you how quickly you can read the next batch of training data. A storage benchmark helped us pinpoint the bottleneck in that run. One check I’d now run early on a new cluster is to measure read throughput with all the training workers reading at once.&lt;/p>
+&lt;p>&lt;strong>Look at the first update after a restart.&lt;/strong> On another run, we resumed training from a checkpoint on a larger cluster, keeping the global batch size unchanged. The initial loss was right where we expected it to be. It shifted immediately after the first parameter update.&lt;/p>
+&lt;p>The initial loss told us very little about what the optimiser would do next. My takeaway was to narrow the comparison to a single training step. I’d start both runs from the same checkpoint, feed them the same batch and compare the loss, the gradients and the change in weights, in that order, to see where the runs first differ.&lt;/p>
+&lt;p>I’ve shared the &lt;a href="https://github.com/ayushbits/llm-development" target="_blank" rel="noopener">scripts, notebooks and slides&lt;/a> from my sessions on benchmarking, data curation and distributed training. By December, &lt;code>llm-development&lt;/code> was my most-starred GitHub repository, with 23 stars and 9 forks.&lt;/p>
+&lt;h2 id="teaching-at-iit-kharagpur">Teaching at IIT Kharagpur&lt;/h2>
+&lt;p>This spring, I taught over 150 students as an adjunct faculty member at IIT Kharagpur. My part of the Deep Learning course covered the systems side of AI, from GPU architecture and profiling to parallelism and inference.&lt;/p>
+&lt;p>Teaching from first principles has a way of exposing gaps in my own understanding. Take the question I started with. To explain why doubling the GPU count might save very little time, I have to walk through a training step and account for what each GPU computes, what it sends to the others and when it has to wait.&lt;/p>
+&lt;p>The &lt;a href="https://github.com/ayushbits/large-scale-ai-lectures" target="_blank" rel="noopener">six lecture decks&lt;/a> are available on GitHub.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Student ratings for lecture clarity and organisation, with 13 ratings of 4 and 10 ratings of 5" srcset="
+/post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_7179d9a2b434b6e48e2a11b7ebd115f5.webp 400w,
+/post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_be96a4653287aad1f09da19610b099e8.webp 760w,
+/post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_1200x1200_fit_q75_h2_lanczos_2.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_7179d9a2b434b6e48e2a11b7ebd115f5.webp"
+width="760"
+height="375"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>&lt;em>Of the 29 students who responded, 23 (79%) rated the clarity and organisation of the lectures 4 or 5 out of 5.&lt;/em>&lt;/p>
+&lt;h2 id="research">Research&lt;/h2>
+&lt;h3 id="how-well-do-language-models-understand-indian-languages">How well do language models understand Indian languages?&lt;/h3>
+&lt;p>For &lt;a href="https://ayushbits.github.io/publication/indicparam/">IndicParam&lt;/a>, published at EMNLP, we curated over 13,000 multiple-choice questions in 11 low-resource Indian languages, including Bodo, Dogri, Maithili and Santali. We separated questions about grammar from those testing factual knowledge. We also tested whether models could match items across two lists or put a set of items in the correct order.&lt;/p>
+&lt;p>Of the 20 language models we evaluated, the best averaged &lt;strong>58% accuracy&lt;/strong>. The &lt;a href="https://huggingface.co/datasets/bharatgenai/IndicParam" target="_blank" rel="noopener">IndicParam dataset&lt;/a> has since crossed &lt;strong>2,400 downloads&lt;/strong> on Hugging Face.&lt;/p>
+&lt;p>By December, IndicParam and three of our earlier datasets had reached &lt;strong>6,858 cumulative downloads&lt;/strong> on Hugging Face.&lt;/p>
+&lt;ul>
+&lt;li>&lt;a href="https://huggingface.co/datasets/bharatgenai/ParamBench" target="_blank" rel="noopener">ParamBench&lt;/a> has over 17,000 questions in Hindi across 21 subjects, from music to law.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/datasets/acomquest/Saamayik" target="_blank" rel="noopener">Sāmayik&lt;/a> brings together around 53,000 pairs of English and Sanskrit sentences for machine translation.&lt;/li>
+&lt;li>Our &lt;a href="https://huggingface.co/datasets/acomquest/sanskrit-ocr-post-correction" target="_blank" rel="noopener">Sanskrit OCR dataset&lt;/a> pairs text extracted from scanned books with corrections made by Sanskrit experts.&lt;/li>
+&lt;/ul>
+&lt;h3 id="which-experts-can-we-remove-from-a-model">Which experts can we remove from a model?&lt;/h3>
+&lt;p>A mixture-of-experts model uses only a few experts for each token, yet keeping all the experts in memory is expensive. In our preprint &lt;a href="https://arxiv.org/abs/2607.08601" target="_blank" rel="noopener">It Takes a MAESTRO To Prune Bad Experts&lt;/a>, we used patterns in how tokens move between experts across layers to decide which experts to remove.&lt;/p>
+&lt;p>After we removed half the experts and fine-tuned GPT-OSS-20B, it retained &lt;strong>92.6% of its original performance&lt;/strong> on average across our benchmarks.&lt;/p>
+&lt;h3 id="two-ways-of-looking-at-thermal-images">Two ways of looking at thermal images&lt;/h3>
+&lt;p>In our &lt;a href="https://ayushbits.github.io/publication/thermal-semantics-wacv/">WACV workshop paper&lt;/a>, we tested whether outlining the objects in a colour photograph would help a model generate a thermal image of the scene. The model that saw only the photograph often did as well as or better than the one that also received the outlines.&lt;/p>
+&lt;p>With &lt;a href="https://ayushbits.github.io/publication/t-clip/">T-CLIP&lt;/a>, published in TMLR, we started with a thermal image and asked how to match it to a description. We generated two kinds of captions, one for the scene as a whole and another for the heat signatures of individual objects. Training separate adapters for the two kinds of captions improved image and text retrieval across three thermal benchmarks.&lt;/p>
+&lt;h3 id="can-a-good-air-quality-forecast-miss-a-pollution-spike">Can a good air quality forecast miss a pollution spike?&lt;/h3>
+&lt;p>This year, some of my work in AI for Science took me into air quality forecasting. With researchers at IIT Delhi, we tested 10 models on simulated pollution data for the Indian subcontinent. Our benchmark, &lt;a href="https://ayushbits.github.io/publication/aqbench/">AQBENCH&lt;/a>, evaluated forecasts up to seven days ahead.&lt;/p>
+&lt;p>Some of the models with the lowest average error &lt;strong>missed most of the cases where pollution exceeded a critical threshold&lt;/strong>. If I were using a forecast to decide when to issue a warning, that’s the first result I’d want to know.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Standing beside the AQBENCH poster at NeurIPS in Sydney" srcset="
+/post/2026-in-review/featured_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_81c48010cf411bc7670bc41d1b285f54.webp 400w,
+/post/2026-in-review/featured_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_accb912e063ed18f25cc282a6ce89d6b.webp 760w,
+/post/2026-in-review/featured_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/featured_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_81c48010cf411bc7670bc41d1b285f54.webp"
+width="760"
+height="570"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>&lt;em>Presenting &lt;a href="https://ayushbits.github.io/talk/aqbench-poster-at-neurips-2026/">AQBENCH at NeurIPS&lt;/a> in Sydney on 8 December.&lt;/em>&lt;/p>
+&lt;p>I also got some time away from GPUs and code to explore Sydney’s beaches and coastal walks.&lt;/p>
+&lt;div class="post-photo-gallery">
+&lt;figure>
+&lt;a href="https://ayushbits.github.io/post/2026-in-review/sydney-01-darling-harbour_hu5cb597eda3f98b0aad8db163313a24fa_2167306_1200x0_resize_q85_bgffffff_lanczos_3.jpg">
+&lt;img src="https://ayushbits.github.io/post/2026-in-review/sydney-01-darling-harbour_hu5cb597eda3f98b0aad8db163313a24fa_2167306_1200x0_resize_q85_bgffffff_lanczos_3.jpg" alt="Darling Harbour in the evening light." width="1200" height="900" loading="lazy" decoding="async">
+&lt;/a>
+&lt;figcaption>Darling Harbour in the evening light.&lt;/figcaption>
+&lt;/figure>
+&lt;figure>
+&lt;a href="https://ayushbits.github.io/post/2026-in-review/sydney-02-harbour-skyline_hu89ec7c7f7f66fd046c233f1a56ca7841_2185764_1200x0_resize_q85_bgffffff_lanczos_3.jpg">
+&lt;img src="https://ayushbits.github.io/post/2026-in-review/sydney-02-harbour-skyline_hu89ec7c7f7f66fd046c233f1a56ca7841_2185764_1200x0_resize_q85_bgffffff_lanczos_3.jpg" alt="Sydney skyline, the Opera House and Harbour Bridge." width="1200" height="900" loading="lazy" decoding="async">
+&lt;/a>
+&lt;figcaption>Sydney skyline, the Opera House and Harbour Bridge.&lt;/figcaption>
+&lt;/figure>
+&lt;figure>
+&lt;a href="https://ayushbits.github.io/post/2026-in-review/sydney-03-koala_hu00cf59c503ff112ff0babbab283174e9_4671841_1200x0_resize_q85_bgffffff_lanczos_3.jpg">
+&lt;img src="https://ayushbits.github.io/post/2026-in-review/sydney-03-koala_hu00cf59c503ff112ff0babbab283174e9_4671841_1200x0_resize_q85_bgffffff_lanczos_3.jpg" alt="A koala resting in a tree." width="1200" height="1600" loading="lazy" decoding="async">
+&lt;/a>
+&lt;figcaption>A koala resting in a tree.&lt;/figcaption>
+&lt;/figure>
+&lt;figure>
+&lt;a href="https://ayushbits.github.io/post/2026-in-review/sydney-04-kangaroos_hu602c446e7f259fb921628e54a55c0990_4590344_1200x0_resize_q85_bgffffff_lanczos_3.jpg">
+&lt;img src="https://ayushbits.github.io/post/2026-in-review/sydney-04-kangaroos_hu602c446e7f259fb921628e54a55c0990_4590344_1200x0_resize_q85_bgffffff_lanczos_3.jpg" alt="Kangaroos taking a break in the shade." width="1200" height="1600" loading="lazy" decoding="async">
+&lt;/a>
+&lt;figcaption>Kangaroos taking a break in the shade.&lt;/figcaption>
+&lt;/figure>
+&lt;/div>
+&lt;h2 id="talks-and-workshops">Talks and workshops&lt;/h2>
+&lt;p>In July, I led a session on distributed training with NVIDIA Megatron at the first in-person &lt;a href="https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/">Frontier Bits&lt;/a> in Bengaluru. We walked through data preparation, pretraining and post-training, and discussed how tensor, pipeline, context and expert parallelism divide the work across GPUs.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Speaking about NVIDIA Megatron at Frontier Bits in Bengaluru" srcset="
+/post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_5447b6f4afc41935213636d821624898.webp 400w,
+/post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_47d96ed0eed6a48a3cde5ba908ff1755.webp 760w,
+/post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_1200x1200_fit_q75_h2_lanczos_3.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_5447b6f4afc41935213636d821624898.webp"
+width="570"
+height="760"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>&lt;em>Frontier Bits, 29 July. Soket AI Labs hosted the session with Women in Product India.&lt;/em>&lt;/p>
+&lt;p>In September, I spoke about AI research, innovation and talent development at &lt;a href="https://ayushbits.github.io/talk/national-ai-manthan-2.0-at-csjmu-kanpur/">National AI Manthan 2.0&lt;/a> in Kanpur.&lt;/p>
+&lt;p>A few days after NeurIPS, I joined the &lt;a href="https://ayushbits.github.io/talk/agentic-ai-workshop-2026-at-iit-delhi/">Agentic AI Workshop at IIT Delhi&lt;/a>. I spoke about the NVIDIA Nemotron family of models at the vLLM Inference Meetup on 14 December and moderated the panel &lt;em>The Rise of Autonomous Agentic AI&lt;/em> two days later.&lt;/p>
+&lt;h2 id="writing-on-agi-quest">Writing on AGI Quest&lt;/h2>
+&lt;p>On &lt;a href="https://agiquest.substack.com/" target="_blank" rel="noopener">AGI Quest&lt;/a>, my Substack newsletter, I wrote about Indian language models, GPU architectures and inference. Writing about how GPUs communicate took me deeper into NVIDIA’s NVLink. I also went a step further back in the supply chain to look at how ASML’s capacity to build lithography machines limits the production of advanced chips.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="AGI Quest articles on ASML’s lithography machines, NVIDIA’s NVLink Fusion and AI inference" srcset="
+/post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_d383b73d7292ccc012d1fdbb40b5ec02.webp 400w,
+/post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_5a65784f2d52af7473c5d652bfe2dcde.webp 760w,
+/post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_1200x1200_fit_q75_h2_lanczos_2.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_d383b73d7292ccc012d1fdbb40b5ec02.webp"
+width="760"
+height="457"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h2 id="reviewing-and-mentoring">Reviewing and mentoring&lt;/h2>
+&lt;p>I reviewed &lt;strong>28 papers&lt;/strong> across ACL ARR (10), AAAI (6), NeurIPS Evaluations and Datasets (4), COLM (2) and the EMNLP and EACL Industry Tracks (6 combined).&lt;/p>
+&lt;p>I also continued meeting students and professionals through &lt;a href="https://topmate.io/ayush_iitb" target="_blank" rel="noopener">Topmate&lt;/a> to discuss research and career decisions. One note I received in December was particularly encouraging.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="A December note on Topmate thanking me for being patient and helpful with research" srcset="
+/post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_1b85ccf43cde28c9875761973c748b04.webp 400w,
+/post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_5d3821ea949aacab46731fc06e9b180b.webp 760w,
+/post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_1200x1200_fit_q75_h2_lanczos_2.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_1b85ccf43cde28c9875761973c748b04.webp"
+width="435"
+height="487"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h2 id="temples-of-india-20">Temples of India 2.0&lt;/h2>
+&lt;p>Two temples can share a name. The same temple can also appear under several names across websites. How do you work out which descriptions belong together and where the temple is?&lt;/p>
+&lt;p>Back in 2018, we &lt;a href="https://aclanthology.org/N18-5010/" target="_blank" rel="noopener">presented our work on this problem at NAACL&lt;/a>. Eight years later, I’m still working on temple search in my spare time.&lt;/p>
+&lt;p>In December, we launched &lt;a href="https://templesofindia.org/" target="_blank" rel="noopener">Temples of India 2.0&lt;/a>. With over &lt;strong>six lakh temple listings&lt;/strong>, the site lets you search by deity, city, state or temple name. We redesigned the website, updated the infrastructure and added a way to verify contributions from the community.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Temples of India 2.0 with search fields for deity, city or state, and temple name" srcset="
+/post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_c27032f6fc6eb7a452a67976a030f8a5.webp 400w,
+/post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_379516f6760d7f7f2efbd1ccd59a9ca1.webp 760w,
+/post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_1200x1200_fit_q75_h2_lanczos_2.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_c27032f6fc6eb7a452a67976a030f8a5.webp"
+width="760"
+height="473"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;hr>
+&lt;p>Thank you to my collaborators, the students at IIT Kharagpur, everyone who shared feedback on my writing and the people who contributed to Temples of India. I learnt a lot from all of you this year.&lt;/p>
+&lt;p>I already have a few projects taking shape for 2027. I look forward to sharing more of them here.&lt;/p>
+&lt;p>Happy New Year!&lt;/p></description></item></channel></rss>

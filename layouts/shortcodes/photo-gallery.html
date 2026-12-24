@@ -1,0 +1,11 @@
+<div class="post-photo-gallery">
+  {{ range .Page.Resources.Match (.Get "pattern") }}
+    {{ $photo := .Resize "1200x jpg q85" }}
+    <figure>
+      <a href="{{ $photo.RelPermalink }}">
+        <img src="{{ $photo.RelPermalink }}" alt="{{ .Title }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" loading="lazy" decoding="async">
+      </a>
+      <figcaption>{{ .Title }}</figcaption>
+    </figure>
+  {{ end }}
+</div>

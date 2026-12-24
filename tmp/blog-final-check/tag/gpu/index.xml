@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>GPU | Ayush Maheshwari</title><link>https://ayushbits.github.io/tag/gpu/</link><atom:link href="https://ayushbits.github.io/tag/gpu/index.xml" rel="self" type="application/rss+xml"/><description>GPU</description><generator>Wowchemy (https://wowchemy.com)</generator><lastBuildDate>Tue, 09 Dec 2025 14:00:00 +0530</lastBuildDate><image><url>https://ayushbits.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url><title>GPU</title><link>https://ayushbits.github.io/tag/gpu/</link></image><item><title>CASML 2025 - LLM Development Workshop at IISc Bangalore</title><link>https://ayushbits.github.io/talk/casml-2025-llm-development-workshop-at-iisc-bangalore/</link><pubDate>Tue, 09 Dec 2025 14:00:00 +0530</pubDate><guid>https://ayushbits.github.io/talk/casml-2025-llm-development-workshop-at-iisc-bangalore/</guid><description>&lt;p>&lt;strong>IndiaAI Official Pre-Summit Event for AI Impact Summit 2026&lt;/strong>&lt;/p>
+&lt;p>Day 2 hands-on technical workshop in collaboration with NVIDIA, covering:&lt;/p>
+&lt;ul>
+&lt;li>End-to-end LLM development workflows&lt;/li>
+&lt;li>Optimizing and deploying models on NVIDIA GPUs&lt;/li>
+&lt;li>GPU-based training and efficient model serving&lt;/li>
+&lt;li>Architecture insights &amp;amp; mixed-precision training techniques&lt;/li>
+&lt;/ul>
+&lt;p>Co-presented with Dr. Manish Modani and the NVIDIA NVAITC team to 150+ attendees.&lt;/p>
+&lt;p>Built for AI developers, researchers, and engineers eager to scale their models with cutting-edge compute infrastructure.&lt;/p></description></item></channel></rss>

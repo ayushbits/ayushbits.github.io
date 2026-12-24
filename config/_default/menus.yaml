@@ -7,9 +7,9 @@ main:
   - name: Home
     url: '#about'
     weight: 10
-  # - name: Posts
-  #   url: '#posts'
-  #   weight: 20
+  - name: Blog
+    url: '/post/'
+    weight: 59
   - name: Experience
     url: '#experience'
     weight: 25

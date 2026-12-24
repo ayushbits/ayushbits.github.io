@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>NVIDIA | Ayush Maheshwari</title><link>https://ayushbits.github.io/tag/nvidia/</link><atom:link href="https://ayushbits.github.io/tag/nvidia/index.xml" rel="self" type="application/rss+xml"/><description>NVIDIA</description><generator>Wowchemy (https://wowchemy.com)</generator><lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://ayushbits.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url><title>NVIDIA</title><link>https://ayushbits.github.io/tag/nvidia/</link></image><item><title>Agentic AI Workshop 2026 at IIT Delhi</title><link>https://ayushbits.github.io/talk/agentic-ai-workshop-2026-at-iit-delhi/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/talk/agentic-ai-workshop-2026-at-iit-delhi/</guid><description>&lt;p>I took part in two sessions at the Agentic AI Workshop, hosted by IIT Delhi’s Yardi School of Artificial Intelligence.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>December 14, 3:00–3:30 p.m. IST&lt;/strong> — Delivered a talk on the &lt;strong>NVIDIA Nemotron model family&lt;/strong> at the vLLM Inference Meetup, the workshop pre-event.&lt;/li>
+&lt;li>&lt;strong>December 16, 2:30–4:00 p.m. IST&lt;/strong> — Moderated &lt;strong>The Rise of Autonomous Agentic AI&lt;/strong>, a panel on how research translates into real-world applications.&lt;/li>
+&lt;/ul></description></item><item><title>National AI Manthan 2.0 at CSJMU Kanpur</title><link>https://ayushbits.github.io/talk/national-ai-manthan-2.0-at-csjmu-kanpur/</link><pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/talk/national-ai-manthan-2.0-at-csjmu-kanpur/</guid><description>&lt;p>I spoke in the general track at National AI Manthan 2.0 on how to accelerate AI research, innovation, and talent development. The session was held at VRLB Auditorium on September 13, the second day of the summit.&lt;/p></description></item><item><title>Frontier Bits: Distributed LLM Training with NVIDIA Megatron</title><link>https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/</link><pubDate>Wed, 29 Jul 2026 20:00:00 +0530</pubDate><guid>https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/</guid><description>&lt;p>I led a technical session on NVIDIA Megatron at Frontier Bits, hosted by Soket AI Labs in collaboration with Women in Product India. We discussed data preparation, pretraining, and post-training, as well as how tensor, pipeline, context, and expert parallelism divide the training workload across accelerators.&lt;/p></description></item><item><title>CASML 2025 - LLM Development Workshop at IISc Bangalore</title><link>https://ayushbits.github.io/talk/casml-2025-llm-development-workshop-at-iisc-bangalore/</link><pubDate>Tue, 09 Dec 2025 14:00:00 +0530</pubDate><guid>https://ayushbits.github.io/talk/casml-2025-llm-development-workshop-at-iisc-bangalore/</guid><description>&lt;p>&lt;strong>IndiaAI Official Pre-Summit Event for AI Impact Summit 2026&lt;/strong>&lt;/p>
+&lt;p>Day 2 hands-on technical workshop in collaboration with NVIDIA, covering:&lt;/p>
+&lt;ul>
+&lt;li>End-to-end LLM development workflows&lt;/li>
+&lt;li>Optimizing and deploying models on NVIDIA GPUs&lt;/li>
+&lt;li>GPU-based training and efficient model serving&lt;/li>
+&lt;li>Architecture insights &amp;amp; mixed-precision training techniques&lt;/li>
+&lt;/ul>
+&lt;p>Co-presented with Dr. Manish Modani and the NVIDIA NVAITC team to 150+ attendees.&lt;/p>
+&lt;p>Built for AI developers, researchers, and engineers eager to scale their models with cutting-edge compute infrastructure.&lt;/p></description></item><item><title>C-DAC &amp; NVIDIA Foundational Models Lecture Series</title><link>https://ayushbits.github.io/talk/c-dac-nvidia-foundational-models-lecture-series/</link><pubDate>Sun, 15 Dec 2024 10:00:00 +0000</pubDate><guid>https://ayushbits.github.io/talk/c-dac-nvidia-foundational-models-lecture-series/</guid><description>&lt;p>&lt;strong>Lecture Series on Foundational Models Development - Collaboration with C-DAC&lt;/strong>&lt;/p>
+&lt;p>Multi-session hands-on workshop series covering the complete foundational models (FMs) development lifecycle. Attended by 1000+ participants across research labs, academia and industry.
+List of sessions delivered by me.&lt;/p>
+&lt;p>&lt;strong>Series Topics:&lt;/strong>&lt;/p>
+&lt;ol>
+&lt;li>Cluster Health Check using NCCL and MLPerf Benchmarks&lt;/li>
+&lt;li>Large-scale data curation&lt;/li>
+&lt;li>Distributed and stable training&lt;/li>
+&lt;li>Deploying Foundational Models: Challenges and Best Practices&lt;/li>
+&lt;li>Post-training and Evaluation&lt;/li>
+&lt;/ol>
+&lt;p>This series brings cutting-edge foundational model development to practitioners and researchers across India.&lt;/p></description></item></channel></rss>

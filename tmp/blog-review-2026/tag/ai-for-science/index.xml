@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI for Science | Ayush Maheshwari</title>
+    <link>https://ayushbits.github.io/tag/ai-for-science/</link>
+      <atom:link href="https://ayushbits.github.io/tag/ai-for-science/index.xml" rel="self" type="application/rss+xml" />
+    <description>AI for Science</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><lastBuildDate>Tue, 08 Dec 2026 18:00:00 +1100</lastBuildDate>
+    <image>
+      <url>https://ayushbits.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
+      <title>AI for Science</title>
+      <link>https://ayushbits.github.io/tag/ai-for-science/</link>
+    </image>
+    
+    <item>
+      <title>AQBENCH Poster at NeurIPS 2026</title>
+      <link>https://ayushbits.github.io/talk/aqbench-poster-at-neurips-2026/</link>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +1100</pubDate>
+      <guid>https://ayushbits.github.io/talk/aqbench-poster-at-neurips-2026/</guid>
+      <description>&lt;p&gt;I presented &lt;strong&gt;AQBENCH: Benchmarking Neural Surrogates for Air Quality Forecasting&lt;/strong&gt; in the Evaluations and Datasets track at NeurIPS 2026. The benchmark evaluates neural models on long-horizon air quality forecasting, pollution threshold exceedances, and extreme pollution episodes.&lt;/p&gt;
+&lt;p&gt;The poster was part of Sydney Poster Session 2 on December 8, from 6 to 9 p.m. AEDT, at board S2809. &lt;a href=&#34;https://ayushbits.github.io/publication/aqbench/&#34;&gt;Read the paper&lt;/a&gt;.&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

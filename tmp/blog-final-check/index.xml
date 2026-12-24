@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ayush Maheshwari</title><link>https://ayushbits.github.io/</link><atom:link href="https://ayushbits.github.io/index.xml" rel="self" type="application/rss+xml"/><description>Ayush Maheshwari</description><generator>Wowchemy (https://wowchemy.com)</generator><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate><image><url>https://ayushbits.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url><title>Ayush Maheshwari</title><link>https://ayushbits.github.io/</link></image><item><title>2026: A Year in Review</title><link>https://ayushbits.github.io/post/2026-in-review/</link><pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/post/2026-in-review/</guid><description>&lt;p>If I double the number of GPUs, how much faster will my model train?&lt;/p>
+&lt;p>I spent a good part of 2026 thinking about questions like this, both at NVIDIA and while preparing lectures for the Deep Learning course at IIT Kharagpur. In one case, we could have added more GPUs and still been waiting for the same thing. The training data wasn’t arriving fast enough.&lt;/p>
+&lt;h2 id="what-i-learnt-from-training-models-at-scale">What I learnt from training models at scale&lt;/h2>
+&lt;p>At NVIDIA, I worked on distributed pretraining, mixture-of-experts models, low-precision computing and post-training with reinforcement learning. A highlight for me was contributing to &lt;a href="https://soket.ai/reports/eka-1-technical-report.pdf#page=21" target="_blank" rel="noopener">EKA-1&lt;/a>, an open-weight language model for Indian languages and English developed by Soket AI under the IndiaAI Mission.&lt;/p>
+&lt;p>&lt;strong>Benchmark the storage system too.&lt;/strong> We spent a fair amount of time running NCCL tests to measure how quickly GPUs could exchange data within and across nodes. We also used High Performance Linpack (HPL) to benchmark the cluster’s compute performance.&lt;/p>
+&lt;p>Neither test tells you how quickly you can read the next batch of training data. A storage benchmark helped us pinpoint the bottleneck in that run. One check I’d now run early on a new cluster is to measure read throughput with all the training workers reading at once.&lt;/p>
+&lt;p>&lt;strong>Look at the first update after a restart.&lt;/strong> On another run, we resumed training from a checkpoint on a larger cluster, keeping the global batch size unchanged. The initial loss was right where we expected it to be. It shifted immediately after the first parameter update.&lt;/p>
+&lt;p>The initial loss told us very little about what the optimiser would do next. My takeaway was to narrow the comparison to a single training step. I’d start both runs from the same checkpoint, feed them the same batch and compare the loss, the gradients and the change in weights, in that order, to see where the runs first differ.&lt;/p>
+&lt;p>I’ve shared the &lt;a href="https://github.com/ayushbits/llm-development" target="_blank" rel="noopener">scripts, notebooks and slides&lt;/a> from my sessions on benchmarking, data curation and distributed training. By December, &lt;code>llm-development&lt;/code> was my most-starred GitHub repository, with 23 stars and 9 forks.&lt;/p>
+&lt;h2 id="teaching-at-iit-kharagpur">Teaching at IIT Kharagpur&lt;/h2>
+&lt;p>This spring, I taught over 150 students as an adjunct faculty member at IIT Kharagpur. My part of the Deep Learning course covered the systems side of AI, from GPU architecture and profiling to parallelism and inference.&lt;/p>
+&lt;p>Teaching from first principles has a way of exposing gaps in my own understanding. Take the question I started with. To explain why doubling the GPU count might save very little time, I have to walk through a training step and account for what each GPU computes, what it sends to the others and when it has to wait.&lt;/p>
+&lt;p>The &lt;a href="https://github.com/ayushbits/large-scale-ai-lectures" target="_blank" rel="noopener">six lecture decks&lt;/a> are available on GitHub.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Student ratings for lecture clarity and organisation, with 13 ratings of 4 and 10 ratings of 5" srcset="
+/post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_7179d9a2b434b6e48e2a11b7ebd115f5.webp 400w,
+/post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_be96a4653287aad1f09da19610b099e8.webp 760w,
+/post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_1200x1200_fit_q75_h2_lanczos_2.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_7179d9a2b434b6e48e2a11b7ebd115f5.webp"
+width="760"
+height="375"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>&lt;em>Of the 29 students who responded, 23 (79%) rated the clarity and organisation of the lectures 4 or 5 out of 5.&lt;/em>&lt;/p>
+&lt;h2 id="research">Research&lt;/h2>
+&lt;h3 id="how-well-do-language-models-understand-indian-languages">How well do language models understand Indian languages?&lt;/h3>
+&lt;p>For &lt;a href="https://ayushbits.github.io/publication/indicparam/">IndicParam&lt;/a>, published at EMNLP, we curated over 13,000 multiple-choice questions in 11 low-resource Indian languages, including Bodo, Dogri, Maithili and Santali. We separated questions about grammar from those testing factual knowledge. We also tested whether models could match items across two lists or put a set of items in the correct order.&lt;/p>
+&lt;p>Of the 20 language models we evaluated, the best averaged &lt;strong>58% accuracy&lt;/strong>. The &lt;a href="https://huggingface.co/datasets/bharatgenai/IndicParam" target="_blank" rel="noopener">IndicParam dataset&lt;/a> has since crossed &lt;strong>2,400 downloads&lt;/strong> on Hugging Face.&lt;/p>
+&lt;p>By December, IndicParam and three of our earlier datasets had reached &lt;strong>6,858 cumulative downloads&lt;/strong> on Hugging Face.&lt;/p>
+&lt;ul>
+&lt;li>&lt;a href="https://huggingface.co/datasets/bharatgenai/ParamBench" target="_blank" rel="noopener">ParamBench&lt;/a> has over 17,000 questions in Hindi across 21 subjects, from music to law.&lt;/li>
+&lt;li>&lt;a href="https://huggingface.co/datasets/acomquest/Saamayik" target="_blank" rel="noopener">Sāmayik&lt;/a> brings together around 53,000 pairs of English and Sanskrit sentences for machine translation.&lt;/li>
+&lt;li>Our &lt;a href="https://huggingface.co/datasets/acomquest/sanskrit-ocr-post-correction" target="_blank" rel="noopener">Sanskrit OCR dataset&lt;/a> pairs text extracted from scanned books with corrections made by Sanskrit experts.&lt;/li>
+&lt;/ul>
+&lt;h3 id="which-experts-can-we-remove-from-a-model">Which experts can we remove from a model?&lt;/h3>
+&lt;p>A mixture-of-experts model uses only a few experts for each token, yet keeping all the experts in memory is expensive. In our preprint &lt;a href="https://arxiv.org/abs/2607.08601" target="_blank" rel="noopener">It Takes a MAESTRO To Prune Bad Experts&lt;/a>, we used patterns in how tokens move between experts across layers to decide which experts to remove.&lt;/p>
+&lt;p>After we removed half the experts and fine-tuned GPT-OSS-20B, it retained &lt;strong>92.6% of its original performance&lt;/strong> on average across our benchmarks.&lt;/p>
+&lt;h3 id="two-ways-of-looking-at-thermal-images">Two ways of looking at thermal images&lt;/h3>
+&lt;p>In our &lt;a href="https://ayushbits.github.io/publication/thermal-semantics-wacv/">WACV workshop paper&lt;/a>, we tested whether outlining the objects in a colour photograph would help a model generate a thermal image of the scene. The model that saw only the photograph often did as well as or better than the one that also received the outlines.&lt;/p>
+&lt;p>With &lt;a href="https://ayushbits.github.io/publication/t-clip/">T-CLIP&lt;/a>, published in TMLR, we started with a thermal image and asked how to match it to a description. We generated two kinds of captions, one for the scene as a whole and another for the heat signatures of individual objects. Training separate adapters for the two kinds of captions improved image and text retrieval across three thermal benchmarks.&lt;/p>
+&lt;h3 id="can-a-good-air-quality-forecast-miss-a-pollution-spike">Can a good air quality forecast miss a pollution spike?&lt;/h3>
+&lt;p>This year, some of my work in AI for Science took me into air quality forecasting. With researchers at IIT Delhi, we tested 10 models on simulated pollution data for the Indian subcontinent. Our benchmark, &lt;a href="https://ayushbits.github.io/publication/aqbench/">AQBENCH&lt;/a>, evaluated forecasts up to seven days ahead.&lt;/p>
+&lt;p>Some of the models with the lowest average error &lt;strong>missed most of the cases where pollution exceeded a critical threshold&lt;/strong>. If I were using a forecast to decide when to issue a warning, that’s the first result I’d want to know.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Standing beside the AQBENCH poster at NeurIPS in Sydney" srcset="
+/post/2026-in-review/featured_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_81c48010cf411bc7670bc41d1b285f54.webp 400w,
+/post/2026-in-review/featured_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_accb912e063ed18f25cc282a6ce89d6b.webp 760w,
+/post/2026-in-review/featured_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_1200x1200_fit_q75_h2_lanczos.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/featured_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_81c48010cf411bc7670bc41d1b285f54.webp"
+width="760"
+height="570"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>&lt;em>Presenting &lt;a href="https://ayushbits.github.io/talk/aqbench-poster-at-neurips-2026/">AQBENCH at NeurIPS&lt;/a> in Sydney on 8 December.&lt;/em>&lt;/p>
+&lt;p>I also got some time away from GPUs and code to explore Sydney’s beaches and coastal walks.&lt;/p>
+&lt;div class="post-photo-gallery">
+&lt;figure>
+&lt;a href="https://ayushbits.github.io/post/2026-in-review/sydney-01-darling-harbour_hu5cb597eda3f98b0aad8db163313a24fa_2167306_1200x0_resize_q85_bgffffff_lanczos_3.jpg">
+&lt;img src="https://ayushbits.github.io/post/2026-in-review/sydney-01-darling-harbour_hu5cb597eda3f98b0aad8db163313a24fa_2167306_1200x0_resize_q85_bgffffff_lanczos_3.jpg" alt="Darling Harbour in the evening light." width="1200" height="900" loading="lazy" decoding="async">
+&lt;/a>
+&lt;figcaption>Darling Harbour in the evening light.&lt;/figcaption>
+&lt;/figure>
+&lt;figure>
+&lt;a href="https://ayushbits.github.io/post/2026-in-review/sydney-02-harbour-skyline_hu89ec7c7f7f66fd046c233f1a56ca7841_2185764_1200x0_resize_q85_bgffffff_lanczos_3.jpg">
+&lt;img src="https://ayushbits.github.io/post/2026-in-review/sydney-02-harbour-skyline_hu89ec7c7f7f66fd046c233f1a56ca7841_2185764_1200x0_resize_q85_bgffffff_lanczos_3.jpg" alt="Sydney skyline, the Opera House and Harbour Bridge." width="1200" height="900" loading="lazy" decoding="async">
+&lt;/a>
+&lt;figcaption>Sydney skyline, the Opera House and Harbour Bridge.&lt;/figcaption>
+&lt;/figure>
+&lt;figure>
+&lt;a href="https://ayushbits.github.io/post/2026-in-review/sydney-03-koala_hu00cf59c503ff112ff0babbab283174e9_4671841_1200x0_resize_q85_bgffffff_lanczos_3.jpg">
+&lt;img src="https://ayushbits.github.io/post/2026-in-review/sydney-03-koala_hu00cf59c503ff112ff0babbab283174e9_4671841_1200x0_resize_q85_bgffffff_lanczos_3.jpg" alt="A koala resting in a tree." width="1200" height="1600" loading="lazy" decoding="async">
+&lt;/a>
+&lt;figcaption>A koala resting in a tree.&lt;/figcaption>
+&lt;/figure>
+&lt;figure>
+&lt;a href="https://ayushbits.github.io/post/2026-in-review/sydney-04-kangaroos_hu602c446e7f259fb921628e54a55c0990_4590344_1200x0_resize_q85_bgffffff_lanczos_3.jpg">
+&lt;img src="https://ayushbits.github.io/post/2026-in-review/sydney-04-kangaroos_hu602c446e7f259fb921628e54a55c0990_4590344_1200x0_resize_q85_bgffffff_lanczos_3.jpg" alt="Kangaroos taking a break in the shade." width="1200" height="1600" loading="lazy" decoding="async">
+&lt;/a>
+&lt;figcaption>Kangaroos taking a break in the shade.&lt;/figcaption>
+&lt;/figure>
+&lt;/div>
+&lt;h2 id="talks-and-workshops">Talks and workshops&lt;/h2>
+&lt;p>In July, I led a session on distributed training with NVIDIA Megatron at the first in-person &lt;a href="https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/">Frontier Bits&lt;/a> in Bengaluru. We walked through data preparation, pretraining and post-training, and discussed how tensor, pipeline, context and expert parallelism divide the work across GPUs.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Speaking about NVIDIA Megatron at Frontier Bits in Bengaluru" srcset="
+/post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_5447b6f4afc41935213636d821624898.webp 400w,
+/post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_47d96ed0eed6a48a3cde5ba908ff1755.webp 760w,
+/post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_1200x1200_fit_q75_h2_lanczos_3.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_5447b6f4afc41935213636d821624898.webp"
+width="570"
+height="760"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;p>&lt;em>Frontier Bits, 29 July. Soket AI Labs hosted the session with Women in Product India.&lt;/em>&lt;/p>
+&lt;p>In September, I spoke about AI research, innovation and talent development at &lt;a href="https://ayushbits.github.io/talk/national-ai-manthan-2.0-at-csjmu-kanpur/">National AI Manthan 2.0&lt;/a> in Kanpur.&lt;/p>
+&lt;p>A few days after NeurIPS, I joined the &lt;a href="https://ayushbits.github.io/talk/agentic-ai-workshop-2026-at-iit-delhi/">Agentic AI Workshop at IIT Delhi&lt;/a>. I spoke about the NVIDIA Nemotron family of models at the vLLM Inference Meetup on 14 December and moderated the panel &lt;em>The Rise of Autonomous Agentic AI&lt;/em> two days later.&lt;/p>
+&lt;h2 id="writing-on-agi-quest">Writing on AGI Quest&lt;/h2>
+&lt;p>On &lt;a href="https://agiquest.substack.com/" target="_blank" rel="noopener">AGI Quest&lt;/a>, my Substack newsletter, I wrote about Indian language models, GPU architectures and inference. Writing about how GPUs communicate took me deeper into NVIDIA’s NVLink. I also went a step further back in the supply chain to look at how ASML’s capacity to build lithography machines limits the production of advanced chips.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="AGI Quest articles on ASML’s lithography machines, NVIDIA’s NVLink Fusion and AI inference" srcset="
+/post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_d383b73d7292ccc012d1fdbb40b5ec02.webp 400w,
+/post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_5a65784f2d52af7473c5d652bfe2dcde.webp 760w,
+/post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_1200x1200_fit_q75_h2_lanczos_2.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_d383b73d7292ccc012d1fdbb40b5ec02.webp"
+width="760"
+height="457"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h2 id="reviewing-and-mentoring">Reviewing and mentoring&lt;/h2>
+&lt;p>I reviewed &lt;strong>28 papers&lt;/strong> across ACL ARR (10), AAAI (6), NeurIPS Evaluations and Datasets (4), COLM (2) and the EMNLP and EACL Industry Tracks (6 combined).&lt;/p>
+&lt;p>I also continued meeting students and professionals through &lt;a href="https://topmate.io/ayush_iitb" target="_blank" rel="noopener">Topmate&lt;/a> to discuss research and career decisions. One note I received in December was particularly encouraging.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="A December note on Topmate thanking me for being patient and helpful with research" srcset="
+/post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_1b85ccf43cde28c9875761973c748b04.webp 400w,
+/post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_5d3821ea949aacab46731fc06e9b180b.webp 760w,
+/post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_1200x1200_fit_q75_h2_lanczos_2.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_1b85ccf43cde28c9875761973c748b04.webp"
+width="435"
+height="487"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;h2 id="temples-of-india-20">Temples of India 2.0&lt;/h2>
+&lt;p>Two temples can share a name. The same temple can also appear under several names across websites. How do you work out which descriptions belong together and where the temple is?&lt;/p>
+&lt;p>Back in 2018, we &lt;a href="https://aclanthology.org/N18-5010/" target="_blank" rel="noopener">presented our work on this problem at NAACL&lt;/a>. Eight years later, I’m still working on temple search in my spare time.&lt;/p>
+&lt;p>In December, we launched &lt;a href="https://templesofindia.org/" target="_blank" rel="noopener">Temples of India 2.0&lt;/a>. With over &lt;strong>six lakh temple listings&lt;/strong>, the site lets you search by deity, city, state or temple name. We redesigned the website, updated the infrastructure and added a way to verify contributions from the community.&lt;/p>
+&lt;p>
+&lt;figure >
+&lt;div class="d-flex justify-content-center">
+&lt;div class="w-100" >&lt;img alt="Temples of India 2.0 with search fields for deity, city or state, and temple name" srcset="
+/post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_c27032f6fc6eb7a452a67976a030f8a5.webp 400w,
+/post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_379516f6760d7f7f2efbd1ccd59a9ca1.webp 760w,
+/post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_1200x1200_fit_q75_h2_lanczos_2.webp 1200w"
+src="https://ayushbits.github.io/post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_c27032f6fc6eb7a452a67976a030f8a5.webp"
+width="760"
+height="473"
+loading="lazy" data-zoomable />&lt;/div>
+&lt;/div>&lt;/figure>
+&lt;/p>
+&lt;hr>
+&lt;p>Thank you to my collaborators, the students at IIT Kharagpur, everyone who shared feedback on my writing and the people who contributed to Temples of India. I learnt a lot from all of you this year.&lt;/p>
+&lt;p>I already have a few projects taking shape for 2027. I look forward to sharing more of them here.&lt;/p>
+&lt;p>Happy New Year!&lt;/p></description></item><item><title>Agentic AI Workshop 2026 at IIT Delhi</title><link>https://ayushbits.github.io/talk/agentic-ai-workshop-2026-at-iit-delhi/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/talk/agentic-ai-workshop-2026-at-iit-delhi/</guid><description>&lt;p>I took part in two sessions at the Agentic AI Workshop, hosted by IIT Delhi’s Yardi School of Artificial Intelligence.&lt;/p>
+&lt;ul>
+&lt;li>&lt;strong>December 14, 3:00–3:30 p.m. IST&lt;/strong> — Delivered a talk on the &lt;strong>NVIDIA Nemotron model family&lt;/strong> at the vLLM Inference Meetup, the workshop pre-event.&lt;/li>
+&lt;li>&lt;strong>December 16, 2:30–4:00 p.m. IST&lt;/strong> — Moderated &lt;strong>The Rise of Autonomous Agentic AI&lt;/strong>, a panel on how research translates into real-world applications.&lt;/li>
+&lt;/ul></description></item><item><title>AQBENCH Poster at NeurIPS 2026</title><link>https://ayushbits.github.io/talk/aqbench-poster-at-neurips-2026/</link><pubDate>Tue, 08 Dec 2026 18:00:00 +1100</pubDate><guid>https://ayushbits.github.io/talk/aqbench-poster-at-neurips-2026/</guid><description>&lt;p>I presented &lt;strong>AQBENCH: Benchmarking Neural Surrogates for Air Quality Forecasting&lt;/strong> in the Evaluations and Datasets track at NeurIPS 2026. The benchmark evaluates neural models on long-horizon air quality forecasting, pollution threshold exceedances, and extreme pollution episodes.&lt;/p>
+&lt;p>The poster was part of Sydney Poster Session 2 on December 8, from 6 to 9 p.m. AEDT, at board S2809. &lt;a href="https://ayushbits.github.io/publication/aqbench/">Read the paper&lt;/a>.&lt;/p></description></item><item><title>AQBENCH: Benchmarking Neural Surrogates for Air Quality Forecasting</title><link>https://ayushbits.github.io/publication/aqbench/</link><pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/aqbench/</guid><description/></item><item><title>T-CLIP: Enabling Thermal Perception for Contrastive Language-Image Pretraining</title><link>https://ayushbits.github.io/publication/t-clip/</link><pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/t-clip/</guid><description>&lt;p>Published in &lt;strong>Transactions on Machine Learning Research (TMLR)&lt;/strong>.&lt;/p></description></item><item><title>IndicParam: Benchmark to evaluate LLMs on low-resource Indic Languages</title><link>https://ayushbits.github.io/publication/indicparam/</link><pubDate>Thu, 01 Oct 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/indicparam/</guid><description/></item><item><title>National AI Manthan 2.0 at CSJMU Kanpur</title><link>https://ayushbits.github.io/talk/national-ai-manthan-2.0-at-csjmu-kanpur/</link><pubDate>Sun, 13 Sep 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/talk/national-ai-manthan-2.0-at-csjmu-kanpur/</guid><description>&lt;p>I spoke in the general track at National AI Manthan 2.0 on how to accelerate AI research, innovation, and talent development. The session was held at VRLB Auditorium on September 13, the second day of the summit.&lt;/p></description></item><item><title>Frontier Bits: Distributed LLM Training with NVIDIA Megatron</title><link>https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/</link><pubDate>Wed, 29 Jul 2026 20:00:00 +0530</pubDate><guid>https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/</guid><description>&lt;p>I led a technical session on NVIDIA Megatron at Frontier Bits, hosted by Soket AI Labs in collaboration with Women in Product India. We discussed data preparation, pretraining, and post-training, as well as how tensor, pipeline, context, and expert parallelism divide the training workload across accelerators.&lt;/p></description></item><item><title>Rethinking Semantics for Complex-Scene Thermal Image Generation</title><link>https://ayushbits.github.io/publication/thermal-semantics-wacv/</link><pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/thermal-semantics-wacv/</guid><description/></item><item><title>PReMI 2025 Industry Talk: Beyond Transformers, Mamba and State Space Models</title><link>https://ayushbits.github.io/talk/tutorial-at-premi-2025-beyond-transformers-deep-dive-into-mamba-and-ssms/</link><pubDate>Fri, 12 Dec 2025 18:45:00 +0530</pubDate><guid>https://ayushbits.github.io/talk/tutorial-at-premi-2025-beyond-transformers-deep-dive-into-mamba-and-ssms/</guid><description>&lt;p>&lt;strong>Beyond Transformers: A Deep Dive into Mamba and State Space Models&lt;/strong>&lt;/p>
+&lt;p>Presented to 100+ attendees at the 11th International Conference on Pattern Recognition and Machine Intelligence (PReMI 2025), IIT Delhi.&lt;/p>
+&lt;p>The talk covered:&lt;/p>
+&lt;ul>
+&lt;li>State Space Models (SSMs) fundamentals and evolution&lt;/li>
+&lt;li>Mamba architecture - a linear-time sequence modeling alternative to transformers&lt;/li>
+&lt;li>Selective state spaces and their advantages&lt;/li>
+&lt;li>Comparison of SSMs vs Transformers for various sequence modeling tasks&lt;/li>
+&lt;li>Nemotron Nanov3&lt;/li>
+&lt;/ul>
+&lt;p>PReMI 2025 brought together researchers and practitioners in pattern recognition, machine intelligence, and related fields from across the globe.&lt;/p>
+&lt;p>&lt;strong>Conference Date:&lt;/strong> December 11-14, 2025
+&lt;strong>Industry talk:&lt;/strong> December 12, 2025 at 6:45 p.m. IST, Seminar Hall&lt;/p></description></item><item><title>CASML 2025 - LLM Development Workshop at IISc Bangalore</title><link>https://ayushbits.github.io/talk/casml-2025-llm-development-workshop-at-iisc-bangalore/</link><pubDate>Tue, 09 Dec 2025 14:00:00 +0530</pubDate><guid>https://ayushbits.github.io/talk/casml-2025-llm-development-workshop-at-iisc-bangalore/</guid><description>&lt;p>&lt;strong>IndiaAI Official Pre-Summit Event for AI Impact Summit 2026&lt;/strong>&lt;/p>
+&lt;p>Day 2 hands-on technical workshop in collaboration with NVIDIA, covering:&lt;/p>
+&lt;ul>
+&lt;li>End-to-end LLM development workflows&lt;/li>
+&lt;li>Optimizing and deploying models on NVIDIA GPUs&lt;/li>
+&lt;li>GPU-based training and efficient model serving&lt;/li>
+&lt;li>Architecture insights &amp;amp; mixed-precision training techniques&lt;/li>
+&lt;/ul>
+&lt;p>Co-presented with Dr. Manish Modani and the NVIDIA NVAITC team to 150+ attendees.&lt;/p>
+&lt;p>Built for AI developers, researchers, and engineers eager to scale their models with cutting-edge compute infrastructure.&lt;/p></description></item><item><title>ParamBench: A Graduate-Level Benchmark for Evaluating LLM Understanding on Indic Subjects</title><link>https://ayushbits.github.io/publication/parambench/</link><pubDate>Fri, 22 Aug 2025 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/parambench/</guid><description/></item><item><title>LexGen: Domain-aware Multilingual Lexicon Generation</title><link>https://ayushbits.github.io/publication/lexgen-acl/</link><pubDate>Sun, 01 Jun 2025 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/lexgen-acl/</guid><description/></item><item><title>ARISE: Iterative Rule Induction and Synthetic Data Generation for Text Classification</title><link>https://ayushbits.github.io/publication/naacl-arise/</link><pubDate>Sat, 01 Mar 2025 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/naacl-arise/</guid><description/></item><item><title>C-DAC &amp; NVIDIA Foundational Models Lecture Series</title><link>https://ayushbits.github.io/talk/c-dac-nvidia-foundational-models-lecture-series/</link><pubDate>Sun, 15 Dec 2024 10:00:00 +0000</pubDate><guid>https://ayushbits.github.io/talk/c-dac-nvidia-foundational-models-lecture-series/</guid><description>&lt;p>&lt;strong>Lecture Series on Foundational Models Development - Collaboration with C-DAC&lt;/strong>&lt;/p>
+&lt;p>Multi-session hands-on workshop series covering the complete foundational models (FMs) development lifecycle. Attended by 1000+ participants across research labs, academia and industry.
+List of sessions delivered by me.&lt;/p>
+&lt;p>&lt;strong>Series Topics:&lt;/strong>&lt;/p>
+&lt;ol>
+&lt;li>Cluster Health Check using NCCL and MLPerf Benchmarks&lt;/li>
+&lt;li>Large-scale data curation&lt;/li>
+&lt;li>Distributed and stable training&lt;/li>
+&lt;li>Deploying Foundational Models: Challenges and Best Practices&lt;/li>
+&lt;li>Post-training and Evaluation&lt;/li>
+&lt;/ol>
+&lt;p>This series brings cutting-edge foundational model development to practitioners and researchers across India.&lt;/p></description></item><item><title>DictDis: Dictionary Constrained Disambiguation for Improved NMT</title><link>https://ayushbits.github.io/publication/emnlp-dictdis/</link><pubDate>Fri, 01 Nov 2024 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/emnlp-dictdis/</guid><description/></item><item><title>Enhancing Low-Resource NMT with a Multilingual Encoder and Knowledge Distillation: A Case Study</title><link>https://ayushbits.github.io/publication/loresmt-nmt/</link><pubDate>Thu, 15 Aug 2024 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/loresmt-nmt/</guid><description/></item><item><title>FAIR: Filtering of Automatically Induced Rules</title><link>https://ayushbits.github.io/publication/fair_lfs_induction/</link><pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/fair_lfs_induction/</guid><description>&lt;p>The availability of large annotated data can be a critical bottleneck in training machine learning algorithms successfully, especially when applied to diverse domains. Weak supervision offers a promising alternative by accelerating the creation of labeled training data using domainspecific rules. However, it requires users to write a diverse set of high-quality rules to assign labels to the unlabeled data. Automatic Rule Induction (ARI) approaches circumvent this problem by automatically creating rules from features on a small labeled set and filtering a final set of rules from them. In the ARI approach, the crucial step is to filter out a set of a high-quality useful subset of rules from the large set of automatically created rules. In this paper, we propose an algorithm FAIR (Filtering of Automatically Induced Rules) to filter rules from a large number of automatically induced rules using submodular objective functions that account for the collective precision, coverage, and conflicts of the rule set. We experiment with three ARI approaches and five text classification datasets to validate the superior performance of our algorithm with respect to several semi-supervised label aggregation approaches. Further, we show that FAIR achieves statistically significant results in comparison to existing rule-filtering approaches. The source code is available at &lt;a href="https://github.com/ayushbits/FAIR-LF-Induction" target="_blank" rel="noopener">https://github.com/ayushbits/FAIR-LF-Induction&lt;/a>.&lt;/p>
+&lt;p>&amp;ndash;&amp;gt;&lt;/p></description></item><item><title>Sāmayik: A Benchmark and Dataset for English-Sanskrit Translation</title><link>https://ayushbits.github.io/publication/saamayik/</link><pubDate>Fri, 01 Mar 2024 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/saamayik/</guid><description>&lt;p>We release Sāmayik, a dataset of around 53,000 parallel English-Sanskrit sentences, written in contemporary prose. Sanskrit is a classical language still in sustenance and has a rich documented heritage. However, due to the limited availability of digitized content, it still remains a low-resource language. Existing Sanskrit corpora, whether monolingual or bilingual, have predominantly focused on poetry and offer limited coverage of contemporary written materials. Sāmayik is curated from a diverse range of domains, including language instruction material, textual teaching pedagogy, and online tutorials, among others. It stands out as a unique resource that specifically caters to the contemporary usage of Sanskrit, with a primary emphasis on prose writing. Translation models trained on our dataset demonstrate statistically significant improvements when translating out-of-domain contemporary corpora, outperforming models trained on older classical-era poetry datasets. Finally, we also release benchmark models by adapting four multilingual pre-trained models, three of them have not been previously exposed to Sanskrit for translating between English and Sanskrit while one of them is multi-lingual pre-trained translation model including English and Sanskrit. The dataset and source code is present at &lt;a href="https://github.com/ayushbits/saamayik" target="_blank" rel="noopener">https://github.com/ayushbits/saamayik&lt;/a>.&lt;/p>
+&lt;p>&amp;ndash;&amp;gt;&lt;/p></description></item><item><title>Workshop Presentation at NASSCOM NTLF 2024 - Building Indian Language Foundation Models</title><link>https://ayushbits.github.io/talk/workshop-presentation-at-nasscom-nltf-2024-building-indian-language-foundation-models/</link><pubDate>Tue, 20 Feb 2024 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/talk/workshop-presentation-at-nasscom-nltf-2024-building-indian-language-foundation-models/</guid><description>&lt;p>&lt;strong>Workshop: Building Indian Language Foundation Models&lt;/strong>&lt;/p>
+&lt;p>Presented at the NASSCOM Technology and Leadership Forum (NTLF 2024), held in Mumbai on February 20?21, 2024.&lt;/p>
+&lt;h2 id="presentation-overview">Presentation Overview&lt;/h2>
+&lt;p>Shared insights and technical approaches from building large-scale foundation models specifically designed for Indian languages, addressing the unique challenges of linguistic diversity in India.&lt;/p>
+&lt;h2 id="key-topics-covered">Key Topics Covered:&lt;/h2>
+&lt;p>&lt;strong>1. Data Collection &amp;amp; Processing:&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>Large-scale multilingual data curation strategies&lt;/li>
+&lt;li>Quality control for diverse Indian language data&lt;/li>
+&lt;li>Handling code-mixing and transliteration challenges&lt;/li>
+&lt;li>Building evaluation datasets for low-resource languages&lt;/li>
+&lt;/ul>
+&lt;p>&lt;strong>2. Model Architecture &amp;amp; Training:&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>Tokenizer design for morphologically rich Indian languages&lt;/li>
+&lt;li>Training architecture for multilingual models&lt;/li>
+&lt;li>Distributed training on large accelerator clusters&lt;/li>
+&lt;li>Optimization techniques for efficient training&lt;/li>
+&lt;/ul>
+&lt;p>&lt;strong>3. Model Tuning &amp;amp; Deployment:&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>Instruction tuning approaches&lt;/li>
+&lt;li>Preference training for alignment&lt;/li>
+&lt;li>Deployment considerations for production systems&lt;/li>
+&lt;li>Performance evaluation across language families&lt;/li>
+&lt;/ul>
+&lt;p>&lt;strong>4. Real-world Impact:&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>Applications in education, government services, and content creation&lt;/li>
+&lt;li>Bridging the digital divide through vernacular AI&lt;/li>
+&lt;li>Democratizing access to AI technology across India&lt;/li>
+&lt;/ul>
+&lt;h2 id="context">Context&lt;/h2>
+&lt;p>This work was conducted while leading a team of 5 researchers building Indic large language models from scratch, combining technical innovation with practical deployment considerations for India&amp;rsquo;s multilingual landscape.&lt;/p>
+&lt;p>The presentation contributed to NASSCOM&amp;rsquo;s vision of positioning India as a global AI powerhouse.&lt;/p>
+&lt;!--
+&lt;div class="alert alert-note">
+&lt;div>
+Click on the &lt;strong>Slides&lt;/strong> button above to view the built-in slides feature.
+&lt;/div>
+&lt;/div>
+Slides can be added in a few ways:
+- **Create** slides using Wowchemy's [_Slides_](https://wowchemy.com/docs/managing-content/#create-slides) feature and link using `slides` parameter in the front matter of the talk file
+- **Upload** an existing slide deck to `static/` and link using `url_slides` parameter in the front matter of the talk file
+- **Embed** your slides (e.g. Google Slides) or presentation video on this page using [shortcodes](https://wowchemy.com/docs/writing-markdown-latex/).
+Further event details, including [page elements](https://wowchemy.com/docs/writing-markdown-latex/) such as image galleries, can be added to the body of this page. --></description></item><item><title>EIGEN: Expert-Informed Joint Learning Aggregation for High-Fidelity Information Extraction from Document Images</title><link>https://ayushbits.github.io/publication/eigen-ml4health/</link><pubDate>Wed, 01 Nov 2023 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/eigen-ml4health/</guid><description/></item><item><title>Invited Tutorial at EDM 2023 - Data Efficient Machine Learning for Educational Content Creation</title><link>https://ayushbits.github.io/talk/invited-tutorial-at-edm-2023-data-efficient-machine-learning-for-educational-content-creation/</link><pubDate>Fri, 14 Jul 2023 15:30:00 +0530</pubDate><guid>https://ayushbits.github.io/talk/invited-tutorial-at-edm-2023-data-efficient-machine-learning-for-educational-content-creation/</guid><description>&lt;p>&lt;strong>Invited Tutorial: Data Efficient Machine Learning for Educational Content Creation&lt;/strong>&lt;/p>
+&lt;p>Co-presented with Prof. Ganesh Ramakrishnan at the 16th International Conference on Educational Data Mining (EDM 2023), IISc Bangalore.&lt;/p>
+&lt;p>&lt;a href="https://educationaldatamining.org/edm2023/conference-schedule/" target="_blank" rel="noopener">Conference schedule&lt;/a>: July 14, 2023, 3:30?5:00 p.m. and 5:15?6:45 p.m. IST in Hall A.&lt;/p>
+&lt;h2 id="tutorial-overview">Tutorial Overview&lt;/h2>
+&lt;p>This half-day tutorial showcased practical applications of machine learning in education, specifically focusing on neural machine translation (NMT) for making educational content accessible across multilingual societies.&lt;/p>
+&lt;h2 id="key-topics-covered">Key Topics Covered:&lt;/h2>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;strong>Data-efficient NMT techniques&lt;/strong> for low-resource educational content&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Domain-specific translation challenges&lt;/strong> in technical/higher education textbooks&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>UDAAN translation ecosystem&lt;/strong> - our production system that has:&lt;/p>
+&lt;ul>
+&lt;li>Translated 100+ diploma and engineering books&lt;/li>
+&lt;li>Supported 11+ Indian languages&lt;/li>
+&lt;li>Empowered 100+ professional translators&lt;/li>
+&lt;li>Received Presidential recognition&lt;/li>
+&lt;/ul>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Lexicon adherence&lt;/strong> and terminology consistency in technical translation&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Post-editing workflows&lt;/strong> and human-in-the-loop systems&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>Real-world deployment insights&lt;/strong> from large-scale educational content translation&lt;/p>
+&lt;/li>
+&lt;/ul>
+&lt;h2 id="impact">Impact&lt;/h2>
+&lt;p>The UDAAN project demonstrates how ML can bridge language barriers in education, enabling access to technical knowledge for millions of students across India. This work received the &lt;strong>Best Paper Award at CODS-COMAD 2023&lt;/strong>.&lt;/p>
+&lt;p>Tutorial materials and insights from translating hundreds of technical books across diverse Indian languages.&lt;/p>
+&lt;!--
+&lt;div class="alert alert-note">
+&lt;div>
+Click on the &lt;strong>Slides&lt;/strong> button above to view the built-in slides feature.
+&lt;/div>
+&lt;/div>
+Slides can be added in a few ways:
+- **Create** slides using Wowchemy's [_Slides_](https://wowchemy.com/docs/managing-content/#create-slides) feature and link using `slides` parameter in the front matter of the talk file
+- **Upload** an existing slide deck to `static/` and link using `url_slides` parameter in the front matter of the talk file
+- **Embed** your slides (e.g. Google Slides) or presentation video on this page using [shortcodes](https://wowchemy.com/docs/writing-markdown-latex/).
+Further event details, including [page elements](https://wowchemy.com/docs/writing-markdown-latex/) such as image galleries, can be added to the body of this page. --></description></item><item><title>Adaptive Mixing of Auxiliary Losses in Supervised Learning</title><link>https://ayushbits.github.io/publication/reweighing-loss-aaai23/</link><pubDate>Thu, 01 Jun 2023 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/reweighing-loss-aaai23/</guid><description>&lt;p>Apart from the standard supervised learning using hard labels, often auxiliary losses are used in many supervised learning settings to improve the model&amp;rsquo;s generalisation. For example, knowledge distillation adds a second, teacher mimicking loss to the training of a model, where the teacher may be a pretrained model that outputs a richer distribution over labels. Similarly, in settings with limited labelled data, weak labelling information is used in form of labelling functions. Auxiliary losses are introduced here to combat labelling functions that may be noisy rule-based approximations of true labels. We tackle the problem of learning to combine these losses in a principled manner. We introduce AMAL which learns instance-specific weights using meta learning on a validation metric to achieve optimal mixing of losses. Experiments in a number of knowledge distillation and rule denoising domains show that AMAL provides noticeable gains over competitive baselines in those domains. We empirically analyze our method and share insights into the mechanisms through which it provides performance gains.&lt;/p></description></item><item><title>UDAAN - Machine Learning based Post-Editing tool for Document Translation</title><link>https://ayushbits.github.io/publication/udaan-cods/</link><pubDate>Sun, 01 Jan 2023 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/udaan-cods/</guid><description/></item><item><title>Paper Presentations at EMNLP 2022 - Post-OCR Correction and Data Programming</title><link>https://ayushbits.github.io/talk/paper-presentations-at-emnlp-2022-post-ocr-correction-and-data-programming/</link><pubDate>Tue, 06 Dec 2022 13:00:00 +0000</pubDate><guid>https://ayushbits.github.io/talk/paper-presentations-at-emnlp-2022-post-ocr-correction-and-data-programming/</guid><description>&lt;p>&lt;strong>Presented Two Papers at EMNLP 2022&lt;/strong>&lt;/p>
+&lt;p>Attended the 2022 Conference on Empirical Methods in Natural Language Processing (EMNLP) in Abu Dhabi, where I presented two research papers published in EMNLP 2022 Findings.&lt;/p>
+&lt;h2 id="paper-1-post-ocr-text-correction-in-sanskrit">Paper 1: Post-OCR Text Correction in Sanskrit&lt;/h2>
+&lt;p>&lt;strong>Title:&lt;/strong> &amp;ldquo;A Benchmark and Dataset for Post-OCR Text Correction in Sanskrit&amp;rdquo;&lt;/p>
+&lt;p>&lt;strong>Key Contributions:&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>Released multi-domain benchmark with 218K sentences (1.5M words) from 30 different books&lt;/li>
+&lt;li>Covered diverse domains: astronomy, medicine, mathematics (texts up to 18 centuries old)&lt;/li>
+&lt;li>Dataset spans Sanskrit&amp;rsquo;s linguistic and stylistic diversity across 3 millennia&lt;/li>
+&lt;li>Best model (Byt5+SLP1) achieved 23% improvement over OCR output&lt;/li>
+&lt;li>Open-source dataset enabling digitization of 30 million extant Sanskrit manuscripts&lt;/li>
+&lt;/ul>
+&lt;p>&lt;strong>Impact:&lt;/strong> Addressing the digital resource gap for Sanskrit, a classical language with massive manuscript collections.&lt;/p>
+&lt;h2 id="paper-2-spear-data-programming-library">Paper 2: SPEAR Data Programming Library&lt;/h2>
+&lt;p>&lt;strong>Title:&lt;/strong> &amp;ldquo;SPEAR: Semi-supervised Data Programming in Python&amp;rdquo; (System Demonstration)&lt;/p>
+&lt;p>&lt;strong>Key Features:&lt;/strong>&lt;/p>
+&lt;ul>
+&lt;li>Open-source Python library for programmatic data labeling&lt;/li>
+&lt;li>Reduces manual annotation effort through weak supervision&lt;/li>
+&lt;li>Implements cutting-edge approaches: Snorkel, ImplyLoss, Learning to Reweight&lt;/li>
+&lt;li>Integrates semi-supervised learning for efficient training&lt;/li>
+&lt;li>&lt;strong>100+ GitHub stars&lt;/strong> and wide community adoption&lt;/li>
+&lt;/ul>
+&lt;p>&lt;strong>Impact:&lt;/strong> Enabling practitioners to build training datasets efficiently without extensive manual labeling.&lt;/p>
+&lt;p>Both papers address critical challenges in making NLP more accessible and efficient for low-resource scenarios.&lt;/p>
+&lt;!--
+&lt;div class="alert alert-note">
+&lt;div>
+Click on the &lt;strong>Slides&lt;/strong> button above to view the built-in slides feature.
+&lt;/div>
+&lt;/div>
+Slides can be added in a few ways:
+- **Create** slides using Wowchemy's [_Slides_](https://wowchemy.com/docs/managing-content/#create-slides) feature and link using `slides` parameter in the front matter of the talk file
+- **Upload** an existing slide deck to `static/` and link using `url_slides` parameter in the front matter of the talk file
+- **Embed** your slides (e.g. Google Slides) or presentation video on this page using [shortcodes](https://wowchemy.com/docs/writing-markdown-latex/).
+Further event details, including [page elements](https://wowchemy.com/docs/writing-markdown-latex/) such as image galleries, can be added to the body of this page. --></description></item><item><title>SPEAR: Semi-supervised Data Programming in Python</title><link>https://ayushbits.github.io/publication/spear-demo-emnlp/</link><pubDate>Thu, 01 Dec 2022 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/spear-demo-emnlp/</guid><description/></item><item><title>A Benchmark and Dataset for Post-OCR text correction in Sanskrit</title><link>https://ayushbits.github.io/publication/ocr-sanskrit-emnlp/</link><pubDate>Tue, 01 Nov 2022 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/ocr-sanskrit-emnlp/</guid><description>&lt;p>Sanskrit is a classical language with about 30 million extant manuscripts fit for digitisation, available in written, printed or scanned-image forms. However, it is still considered to be a low-resource language when it comes to available digital resources. In this work, we release a post-OCR text correction dataset containing around 218,000 sentences, with 1.5 million words, from 30 different books. Texts in Sanskrit are known to be diverse in terms of their linguistic and stylistic usage since Sanskrit was the `lingua francua&amp;rsquo; for discourse in the Indian subcontinent for about 3 millennia. Keeping this in mind, we release a multi-domain dataset, from areas as diverse as astronomy, medicine and mathematics, with some of them as old as 18 centuries. Further, we release multiple strong baselines as benchmarks for the task, based on pre-trained Seq2Seq language models. We find that our best-performing model, consisting of
+byte level tokenization in conjunction with phonetic encoding (Byt5+SLP1), yields a 23% point increase over the OCR output in terms of word and character error rates. Moreover, we perform extensive experiments in evaluating these models on their performance and analyse common causes of mispredictions both at the graphemic and lexical levels. Our code and dataset is publicly available at &lt;a href="https://github.com/ayushbits/pe-ocr-sanskrit" target="_blank" rel="noopener">https://github.com/ayushbits/pe-ocr-sanskrit&lt;/a>.&lt;/p></description></item><item><title>Learning to Robustly Aggregate Labeling Functions for Semi-supervised Data Programming</title><link>https://ayushbits.github.io/publication/aggregate-lf-acl/</link><pubDate>Sun, 01 May 2022 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/aggregate-lf-acl/</guid><description/></item><item><title>UDAAN - An NMT pipeline + Post-editing tool to translate document (Best Paper Award at CODS-COMAD 2023)</title><link>https://ayushbits.github.io/project/udaan/</link><pubDate>Sat, 01 Jan 2022 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/project/udaan/</guid><description/></item><item><title>SPEAR - Programmatically label and quickly build training data</title><link>https://ayushbits.github.io/project/spear/</link><pubDate>Fri, 01 Oct 2021 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/project/spear/</guid><description/></item><item><title>Rule Augmented Unsupervised Constituency Parsing</title><link>https://ayushbits.github.io/publication/rules-short-acl/</link><pubDate>Sun, 01 Aug 2021 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/rules-short-acl/</guid><description/></item><item><title>Semi-Supervised Data Programming with Subset Selection</title><link>https://ayushbits.github.io/publication/semi-dp-acl/</link><pubDate>Sun, 01 Aug 2021 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/semi-dp-acl/</guid><description>&lt;p>The paradigm of data programming, which uses weak supervision in the form of rules/labelling functions, and semi-supervised learning, which augments small amounts of labelled data with a large unlabelled dataset, have shown great promise in several text classification scenarios. In this work, we argue that by not using any labelled data, data programming based approaches can yield sub-optimal performances, particularly when the labelling functions are noisy. The first contribution of this work is an introduction of a framework, SPEAR which is a semi-supervised data programming paradigm that learns a joint model that effectively uses the rules/labelling func- tions along with semi-supervised loss functions on the feature space. Next, we also study SPEAR-SS which additionally does subset selection on top of the joint semi-supervised data programming objective and selects a set of examples that can be used as the labelled set by SPEAR . The goal of SPEAR-SS is to ensure that the labelled data can complement the labelling functions, thereby benefiting from both data-programming as well as appropriately selected data for human labelling. We demonstrate that by effectively combining semi-supervision, data-programming, and sub- set selection paradigms, we significantly out-perform the current state-of-the-art on seven publicly available datasets.
+The source code is available &lt;a href="https://github.com/ayushbits/Semi-Supervised-LFs-Subset-Selection" target="_blank" rel="noopener">https://github.com/ayushbits/Semi-Supervised-LFs-Subset-Selection&lt;/a>.&lt;/p></description></item><item><title>Unsupervised Learning of Explainable Parse Trees for Improved Generalisation</title><link>https://ayushbits.github.io/publication/parsetree-ijcnn/</link><pubDate>Thu, 01 Jul 2021 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/parsetree-ijcnn/</guid><description/></item><item><title>Joint Learning of Hyperbolic Label Embeddings for Hierarchical Multi-label Classification</title><link>https://ayushbits.github.io/publication/joint_learning_hyperbolic/</link><pubDate>Thu, 01 Apr 2021 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/joint_learning_hyperbolic/</guid><description>&lt;p>We consider the problem of multi-label classification, where the labels lie in a hierarchy. However, unlike most existing works in hierarchical multi-label classification, we do not assume that the label-hierarchy is known. Encouraged by the recent success of hyperbolic embeddings in capturing hierarchical relations, we propose to jointly learn the classifier parameters as well as the label embeddings. Such a joint learning is expected to provide a two-fold advantage: i) the classifier generalises better as it leverages the prior knowledge of existence of a hierarchy over the labels, and ii) in addition to the label co-occurrence information, the label-embedding may benefit from the manifold structure of the input datapoints, leading to embeddings that are more faithful to the label hierarchy. We propose a novel formulation for the joint learning and empirically evaluate its efficacy. The results show that the joint learning improves over the baseline that employs label co-occurrence based pre-trained hyperbolic embeddings. Moreover, the proposed classifiers achieve state-of-the-art generalization on standard benchmarks. We also present evaluation of the hyperbolic embeddings obtained by joint learning and show that they represent the hierarchy more accurately than the other alternatives. The source code of the paper is available at &lt;a href="https://github.com/soumyac1999/hyperbolic-label-emb-for-hmc" target="_blank" rel="noopener">https://github.com/soumyac1999/hyperbolic-label-emb-for-hmc&lt;/a>&lt;/p>
+&lt;p>&amp;ndash;&amp;gt;&lt;/p></description></item><item><title>Tale of tails using rule augmented sequence labeling for event extraction</title><link>https://ayushbits.github.io/publication/tail-starai/</link><pubDate>Sat, 01 Aug 2020 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/tail-starai/</guid><description/></item><item><title>OCR On-the-Go: Robust End-to-end Systems for Reading License Plates and Street Signs</title><link>https://ayushbits.github.io/publication/ocr-icdar/</link><pubDate>Fri, 01 Nov 2019 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/ocr-icdar/</guid><description/></item><item><title>Temples of India</title><link>https://ayushbits.github.io/project/tofi/</link><pubDate>Tue, 01 Oct 2019 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/project/tofi/</guid><description>&lt;p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.&lt;/p>
+&lt;p>Nullam vel molestie justo. Curabitur vitae efficitur leo. In hac habitasse platea dictumst. Sed pulvinar mauris dui, eget varius purus congue ac. Nulla euismod, lorem vel elementum dapibus, nunc justo porta mi, sed tempus est est vel tellus. Nam et enim eleifend, laoreet sem sit amet, elementum sem. Morbi ut leo congue, maximus velit ut, finibus arcu. In et libero cursus, rutrum risus non, molestie leo. Nullam congue quam et volutpat malesuada. Sed risus tortor, pulvinar et dictum nec, sodales non mi. Phasellus lacinia commodo laoreet. Nam mollis, erat in feugiat consectetur, purus eros egestas tellus, in auctor urna odio at nibh. Mauris imperdiet nisi ac magna convallis, at rhoncus ligula cursus.&lt;/p>
+&lt;p>Cras aliquam rhoncus ipsum, in hendrerit nunc mattis vitae. Duis vitae efficitur metus, ac tempus leo. Cras nec fringilla lacus. Quisque sit amet risus at ipsum pharetra commodo. Sed aliquam mauris at consequat eleifend. Praesent porta, augue sed viverra bibendum, neque ante euismod ante, in vehicula justo lorem ac eros. Suspendisse augue libero, venenatis eget tincidunt ut, malesuada at lorem. Donec vitae bibendum arcu. Aenean maximus nulla non pretium iaculis. Quisque imperdiet, nulla in pulvinar aliquet, velit quam ultrices quam, sit amet fringilla leo sem vel nunc. Mauris in lacinia lacus.&lt;/p>
+&lt;p>Suspendisse a tincidunt lacus. Curabitur at urna sagittis, dictum ante sit amet, euismod magna. Sed rutrum massa id tortor commodo, vitae elementum turpis tempus. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean purus turpis, venenatis a ullamcorper nec, tincidunt et massa. Integer posuere quam rutrum arcu vehicula imperdiet. Mauris ullamcorper quam vitae purus congue, quis euismod magna eleifend. Vestibulum semper vel augue eget tincidunt. Fusce eget justo sodales, dapibus odio eu, ultrices lorem. Duis condimentum lorem id eros commodo, in facilisis mauris scelerisque. Morbi sed auctor leo. Nullam volutpat a lacus quis pharetra. Nulla congue rutrum magna a ornare.&lt;/p>
+&lt;p>Aliquam in turpis accumsan, malesuada nibh ut, hendrerit justo. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Quisque sed erat nec justo posuere suscipit. Donec ut efficitur arcu, in malesuada neque. Nunc dignissim nisl massa, id vulputate nunc pretium nec. Quisque eget urna in risus suscipit ultricies. Pellentesque odio odio, tincidunt in eleifend sed, posuere a diam. Nam gravida nisl convallis semper elementum. Morbi vitae felis faucibus, vulputate orci placerat, aliquet nisi. Aliquam erat volutpat. Maecenas sagittis pulvinar purus, sed porta quam laoreet at.&lt;/p></description></item><item><title>Peak Electricity Demand and Global Warming in the Industrial and Residential areas of Pune : An Extreme Value Approach</title><link>https://ayushbits.github.io/publication/elec-pune/</link><pubDate>Thu, 22 Aug 2019 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/elec-pune/</guid><description/></item><item><title>DynGAN: Generative Adversarial Networks for Dynamic Network Embedding</title><link>https://ayushbits.github.io/publication/dyngan/</link><pubDate>Sat, 01 Jun 2019 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/dyngan/</guid><description/></item><item><title>Representation Learning on Graphs by Integrating Content and Structure Information</title><link>https://ayushbits.github.io/publication/rep_learning/</link><pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/rep_learning/</guid><description/></item><item><title>Entity Resolution and Location Disambiguation in the Ancient Hindu Temples Domain using Web Data</title><link>https://ayushbits.github.io/publication/temples-demo/</link><pubDate>Thu, 01 Nov 2018 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/publication/temples-demo/</guid><description/></item><item><title>Updates</title><link>https://ayushbits.github.io/news/</link><pubDate>Fri, 01 Dec 2017 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/news/</guid><description>
+&lt;ul>
+&lt;li>
+&lt;p>&lt;strong>[Nov 26]&lt;/strong> &lt;a href="https://ayushbits.github.io/publication/t-clip/">T-CLIP: Enabling Thermal Perception for Contrastive Language-Image Pretraining&lt;/a> was published in TMLR.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Sep 26]&lt;/strong> Paper accepted at NeurIPS &amp;lsquo;26 - &lt;a href="https://ayushbits.github.io/publication/aqbench/">&lt;strong>AQBENCH: Benchmarking Neural Surrogates for Air Quality Forecasting&lt;/strong>&lt;/a> ! ❤️ 😇&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Aug 26]&lt;/strong> Our paper on benchmarking LLMs on extremely-low resource Indic languages is accepted at EMNLP (Main) 🎇 [&lt;a href="https://aclanthology.org/2026.emnlp-main.250/" target="_blank" rel="noopener">IndicParam: Benchmark to evaluate LLMs on low-resource Indic Languages&lt;/a>]&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[May 25]&lt;/strong> Our paper on domain aware lexicon generation is accepted at ACL Main Conference 2025 ❤️ 😊 [&lt;a href="https://aclanthology.org/2025.acl-long.365/" target="_blank" rel="noopener">LexGen: Domain aware multilingual lexicon generation&lt;/a>]&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Jan 25]&lt;/strong> Our paper on synthetic data generation, &lt;em>ARISE: Iterative Rule Induction and Synthetic Data Generation for Text Classification&lt;/em> is accepted at NAACL 2025 🎆🎇 [&lt;a href="https://aclanthology.org/2025.findings-naacl.359/" target="_blank" rel="noopener">Paper&lt;/a>]&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Nov 24]&lt;/strong> Delighted to announce that my PhD work is awarded with &lt;em>Impactful Research Award 2023&lt;/em> by IIT Bombay ❤️ 🎇!&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Oct 24]&lt;/strong> Joined &lt;em>NVIDIA&lt;/em> 😌! Excited to be a part of the future of AI 😇&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Sep 24]&lt;/strong> Our paper on &lt;em>Dictionary Constrained Disambiguation for Improved NMT&lt;/em> is accepted at EMNLP 2024 [&lt;a href="https://arxiv.org/abs/2210.06996" target="_blank" rel="noopener">Paper&lt;/a>] ❤️ 😌&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[July 24]&lt;/strong> I have successfully defended my PhD thesis on &lt;em>Knowledge Integration in Language Processing Models using Constraint Ingestion and Generation&lt;/em> 😇😊🎆 {Arxiv soon!}&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[July 24]&lt;/strong> Our paper on &lt;a href="https://aclanthology.org/2024.loresmt-1.7/" target="_blank" rel="noopener">Enhancing Low-Resource NMT with a Multilingual Encoder and Knowledge Distillation&lt;/a> was accepted for LoResMT at ACL 2024 🎉.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Feb 24]&lt;/strong> Our paper on development of English - Sanskrit parallel corpus is accepted at LREC-COLING 2024. [&lt;a href="https://arxiv.org/abs/2305.14004" target="_blank" rel="noopener">Pre-print&lt;/a>]&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Jan 24]&lt;/strong> Our paper on &amp;lsquo;Filtering of automatically induced rules for weak supervision&amp;rsquo; accepted at EACL 2024 ❤️. [&lt;a href="https://aclanthology.org/2024.eacl-long.34.pdf" target="_blank" rel="noopener">Paper&lt;/a>]&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Nov 23]&lt;/strong> Paper accepted at &lt;a href="http://ml4h.cc/2023" target="_blank" rel="noopener">Machine Learning for Health&lt;/a> Conference (co-located with Neurips) [&lt;a href="https://proceedings.mlr.press/v225/singh23a.html" target="_blank" rel="noopener">Paper&lt;/a>] 🥳&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>📝 Serving in the PC for ARR Industry Track 2022 - Present.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>📝 Serving in the PC for ACL ARR, 2022 - Present.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Jul 23]&lt;/strong> 🎤 Along with &lt;a href="https://www.cse.iitb.ac.in/~ganesh" target="_blank" rel="noopener">Prof. Ganesh Ramakrishnan&lt;/a> I delivered an invited half-day tutorial at &lt;a href="https://educationaldatamining.org/edm2023/tutorials/" target="_blank" rel="noopener">Educational Data Mining Conference&lt;/a> held at IISc Bangalore. More details in Talk section below ! 🤩&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Mar 23]&lt;/strong> 📚️ First batch of engineering books translated in Malayalam using our post-editing tool &lt;a href="https://www.youtube.com/live/1rqD-u061SU?feature=share&amp;amp;t=3160" target="_blank" rel="noopener">was released by Honourable President of India&lt;/a> in Thiruvananthapuram, Kerala. More details &lt;a href="https://udaanproject.org/MediaCoverage" target="_blank" rel="noopener">on this page&lt;/a>.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Jan 23]&lt;/strong> 🏆️ Our paper on &lt;a href="https://ayushbits.github.io/publication/udaan-cods/" target="_blank" rel="noopener">translation post-editing tool&lt;/a> won the best paper award at CoDS-COMAD 2023 🥳.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Dec 22]&lt;/strong> 😍 &lt;a href="https://www.aicte-india.org/content/aicte-acknowledgement-udaan-team-iit-bombay-technical-book-writing-scheme" target="_blank" rel="noopener">All India Council for Technical Education(AICTE) acknowledged&lt;/a> our team of &lt;a href="https://www.udaanproject.org/" target="_blank" rel="noopener">UDAAN project&lt;/a> from IIT Bombay, for providing our end-to-end Machine Translation Framework that includes extensive use of lexical resources, a human-in-the-loop machine learning based post-editing platform, etc. which is being used by AICTE for speedy translation of 100s of textbooks into multiple Indian languages. Glad to be a part of the team 😇 !&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>📝 Served in the PC for ACL 2021, ACL 2022 and EACL 2022&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Nov 22]&lt;/strong> Our work on &lt;a href="https://doi.org/10.1609/aaai.v37i8.26176" target="_blank" rel="noopener">Adaptive Mixing of Auxiliary Losses in Supervised Learning&lt;/a> accepted at AAAI 2023 😇.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Nov 22]&lt;/strong> 🤩 Received grant from EMNLP D&amp;amp;I to travel and present our work at EMNLP 2022 in Abu Dhabi ✈️. Thanks EMNLP D&amp;amp;I !&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Nov 22]&lt;/strong> &lt;a href="https://arxiv.org/abs/2203.01644" target="_blank" rel="noopener">Demo paper&lt;/a> on our in-house translation workbench for efficient translation of documents accepted at CODS-COMAD 2023.&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Oct 22]&lt;/strong> Our NMT work is available on pre-print &lt;a href="https://arxiv.org/abs/2210.06996" target="_blank" rel="noopener">DICTDIS: Dictionary Constrained Disambiguation for Improved NMT&lt;/a>&lt;/p>
+&lt;/li>
+&lt;li>
+&lt;p>&lt;strong>[Oct 22]&lt;/strong> Our &lt;a href="https://aclanthology.org/2022.findings-emnlp.466/" target="_blank" rel="noopener">post-editing work on OCR&lt;/a> in Sanskrit accepted at EMNLP 2022.&lt;/p>
+&lt;/li>
+&lt;/ul></description></item><item><title/><link>https://ayushbits.github.io/admin/config.yml</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ayushbits.github.io/admin/config.yml</guid><description/></item></channel></rss>

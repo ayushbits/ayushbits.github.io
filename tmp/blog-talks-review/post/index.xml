@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog | Ayush Maheshwari</title>
+    <link>https://ayushbits.github.io/post/</link>
+      <atom:link href="https://ayushbits.github.io/post/index.xml" rel="self" type="application/rss+xml" />
+    <description>Blog</description>
+    <generator>Wowchemy (https://wowchemy.com)</generator><lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://ayushbits.github.io/media/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_3.png</url>
+      <title>Blog</title>
+      <link>https://ayushbits.github.io/post/</link>
+    </image>
+    
+    <item>
+      <title>2026: A Year in Review</title>
+      <link>https://ayushbits.github.io/post/2026-in-review/</link>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://ayushbits.github.io/post/2026-in-review/</guid>
+      <description>&lt;p&gt;As 2026 comes to an end, I wanted to document some of the things I built, learnt and experienced throughout the year.&lt;/p&gt;
+&lt;h2 id=&#34;building-ai-at-scale&#34;&gt;Building AI at Scale&lt;/h2&gt;
+&lt;p&gt;My work at NVIDIA gave me an opportunity to deepen my understanding of distributed pretraining, mixture-of-experts architectures, low-precision computing and reinforcement learning-based post-training. A highlight was contributing to EKA-1, an open-weight foundation model developed by Soket AI under the IndiaAI Mission.&lt;/p&gt;
+&lt;p&gt;One of my key learnings was how closely algorithms and computing systems are intertwined at scale. Model architecture, numerical precision, parallelism and communication cannot be thought of independently.&lt;/p&gt;
+&lt;p&gt;I also explored AI for Science. Working with researchers from different scientific disciplines gave me a new appreciation of the role of domain knowledge and physical principles in developing foundation models.&lt;/p&gt;
+&lt;h2 id=&#34;research&#34;&gt;Research&lt;/h2&gt;
+&lt;p&gt;I continued collaborating with researchers across NLP, computer vision, efficient foundation models and scientific machine learning. Some of our research contributions this year:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;NeurIPS:&lt;/strong&gt; &lt;a href=&#34;https://ayushbits.github.io/publication/aqbench/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;AQBENCH&lt;/a&gt; — air quality forecasting.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;EMNLP:&lt;/strong&gt; &lt;a href=&#34;https://ayushbits.github.io/publication/indicparam/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;IndicParam&lt;/a&gt; — evaluating LLMs on low-resource Indian languages.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;TMLR:&lt;/strong&gt; &lt;a href=&#34;https://ayushbits.github.io/publication/t-clip/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;T-CLIP&lt;/a&gt; — thermal perception.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;WACV Workshop:&lt;/strong&gt; &lt;a href=&#34;https://ayushbits.github.io/publication/thermal-semantics-wacv/&#34;&gt;Rethinking Semantics for Complex-Scene Thermal Image Generation&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Preprint:&lt;/strong&gt; &lt;a href=&#34;https://arxiv.org/abs/2607.08601&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;It Takes a MAESTRO To Prune Bad Experts&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I particularly enjoyed working on interdisciplinary problems, where learning about the problem domain is often as interesting as developing the AI solution.&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Presenting AQBENCH at NeurIPS in Sydney&#34; srcset=&#34;
+               /post/2026-in-review/neurips-2026-poster_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_145244d3e34fc5a05d62923f77b37cea.webp 400w,
+               /post/2026-in-review/neurips-2026-poster_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_c14d4a6e6b668d4a3626add0ac1ee5fc.webp 760w,
+               /post/2026-in-review/neurips-2026-poster_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_1200x1200_fit_q75_h2_lanczos.webp 1200w&#34;
+               src=&#34;https://ayushbits.github.io/post/2026-in-review/neurips-2026-poster_hudbb955b9004e10efb2ebb96ff0ccbc22_308914_145244d3e34fc5a05d62923f77b37cea.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;570&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Presenting AQBENCH at NeurIPS, Sydney, December 2026.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Exploring Sydney, its beaches and coastal walks, was a welcome break from research, GPUs and code.&lt;/p&gt;
+&lt;div class=&#34;post-photo-gallery&#34;&gt;
+  
+    
+    &lt;figure&gt;
+      &lt;a href=&#34;https://ayushbits.github.io/post/2026-in-review/sydney-01-darling-harbour_hu5cb597eda3f98b0aad8db163313a24fa_2167306_1200x0_resize_q85_bgffffff_lanczos_3.jpg&#34;&gt;
+        &lt;img src=&#34;https://ayushbits.github.io/post/2026-in-review/sydney-01-darling-harbour_hu5cb597eda3f98b0aad8db163313a24fa_2167306_1200x0_resize_q85_bgffffff_lanczos_3.jpg&#34; alt=&#34;Darling Harbour in the evening light.&#34; width=&#34;1200&#34; height=&#34;900&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+      &lt;/a&gt;
+      &lt;figcaption&gt;Darling Harbour in the evening light.&lt;/figcaption&gt;
+    &lt;/figure&gt;
+  
+    
+    &lt;figure&gt;
+      &lt;a href=&#34;https://ayushbits.github.io/post/2026-in-review/sydney-02-harbour-skyline_hu89ec7c7f7f66fd046c233f1a56ca7841_2185764_1200x0_resize_q85_bgffffff_lanczos_3.jpg&#34;&gt;
+        &lt;img src=&#34;https://ayushbits.github.io/post/2026-in-review/sydney-02-harbour-skyline_hu89ec7c7f7f66fd046c233f1a56ca7841_2185764_1200x0_resize_q85_bgffffff_lanczos_3.jpg&#34; alt=&#34;Sydney skyline, the Opera House and Harbour Bridge.&#34; width=&#34;1200&#34; height=&#34;900&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+      &lt;/a&gt;
+      &lt;figcaption&gt;Sydney skyline, the Opera House and Harbour Bridge.&lt;/figcaption&gt;
+    &lt;/figure&gt;
+  
+    
+    &lt;figure&gt;
+      &lt;a href=&#34;https://ayushbits.github.io/post/2026-in-review/sydney-03-koala_hu00cf59c503ff112ff0babbab283174e9_4671841_1200x0_resize_q85_bgffffff_lanczos_3.jpg&#34;&gt;
+        &lt;img src=&#34;https://ayushbits.github.io/post/2026-in-review/sydney-03-koala_hu00cf59c503ff112ff0babbab283174e9_4671841_1200x0_resize_q85_bgffffff_lanczos_3.jpg&#34; alt=&#34;A koala resting in a tree.&#34; width=&#34;1200&#34; height=&#34;1600&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+      &lt;/a&gt;
+      &lt;figcaption&gt;A koala resting in a tree.&lt;/figcaption&gt;
+    &lt;/figure&gt;
+  
+    
+    &lt;figure&gt;
+      &lt;a href=&#34;https://ayushbits.github.io/post/2026-in-review/sydney-04-kangaroos_hu602c446e7f259fb921628e54a55c0990_4590344_1200x0_resize_q85_bgffffff_lanczos_3.jpg&#34;&gt;
+        &lt;img src=&#34;https://ayushbits.github.io/post/2026-in-review/sydney-04-kangaroos_hu602c446e7f259fb921628e54a55c0990_4590344_1200x0_resize_q85_bgffffff_lanczos_3.jpg&#34; alt=&#34;Kangaroos taking a break in the shade.&#34; width=&#34;1200&#34; height=&#34;1600&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;
+      &lt;/a&gt;
+      &lt;figcaption&gt;Kangaroos taking a break in the shade.&lt;/figcaption&gt;
+    &lt;/figure&gt;
+  
+&lt;/div&gt;
+
+&lt;h2 id=&#34;teaching-at-iit-kharagpur&#34;&gt;Teaching at IIT Kharagpur&lt;/h2&gt;
+&lt;p&gt;I served as Adjunct Faculty at IIT Kharagpur during the spring semester, delivering a series of lectures on the systems perspective of AI to over 150 students as part of the Deep Learning course. The &lt;a href=&#34;https://github.com/ayushbits/large-scale-ai-lectures&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;six lecture decks&lt;/a&gt; cover GPU architecture, profiling, performance optimization, parallelism and inference.&lt;/p&gt;
+&lt;p&gt;Teaching from first principles is a useful way of identifying gaps in one&amp;rsquo;s own understanding. It was also encouraging to receive feedback from students.&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Student feedback on the clarity and organization of lectures&#34; srcset=&#34;
+               /post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_7179d9a2b434b6e48e2a11b7ebd115f5.webp 400w,
+               /post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_be96a4653287aad1f09da19610b099e8.webp 760w,
+               /post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_1200x1200_fit_q75_h2_lanczos_2.webp 1200w&#34;
+               src=&#34;https://ayushbits.github.io/post/2026-in-review/iit-kharagpur-feedback_hued0e33a000b1c60be7d83f26d2a8f830_10978_7179d9a2b434b6e48e2a11b7ebd115f5.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;375&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;23 of 29 respondents (79%) rated the clarity and organization of the lectures 4 or 5 out of 5.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;temples-of-india-20&#34;&gt;Temples of India 2.0&lt;/h2&gt;
+&lt;p&gt;In December, we launched version 2.0 of &lt;a href=&#34;https://templesofindia.org/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Temples of India&lt;/a&gt;, with a redesigned website, improved search and discovery, modernized infrastructure and a verification mechanism for community contributions. The platform now has over six lakh temple listings.&lt;/p&gt;
+&lt;p&gt;Building a product outside my regular work has been a different kind of learning experience, from software engineering and user experience to community building.&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Temples of India 2.0 homepage&#34; srcset=&#34;
+               /post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_c27032f6fc6eb7a452a67976a030f8a5.webp 400w,
+               /post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_379516f6760d7f7f2efbd1ccd59a9ca1.webp 760w,
+               /post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_1200x1200_fit_q75_h2_lanczos_2.webp 1200w&#34;
+               src=&#34;https://ayushbits.github.io/post/2026-in-review/temples-of-india-v2_hu254ffecadf5ccad5b221295e0da6e49e_23064_c27032f6fc6eb7a452a67976a030f8a5.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;473&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Temples of India 2.0&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;agi-quest&#34;&gt;AGI Quest&lt;/h2&gt;
+&lt;p&gt;I wrote several articles on &lt;a href=&#34;https://agiquest.substack.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;AGI Quest&lt;/a&gt;, my Substack newsletter, covering Indian language models, GPU architectures, interconnects, AI inference and semiconductor manufacturing.&lt;/p&gt;
+&lt;p&gt;Writing gave me an opportunity to understand the broader AI ecosystem beyond models and algorithms.&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;A selection of articles from AGI Quest&#34; srcset=&#34;
+               /post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_d383b73d7292ccc012d1fdbb40b5ec02.webp 400w,
+               /post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_5a65784f2d52af7473c5d652bfe2dcde.webp 760w,
+               /post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_1200x1200_fit_q75_h2_lanczos_2.webp 1200w&#34;
+               src=&#34;https://ayushbits.github.io/post/2026-in-review/agi-quest_hu68d395c0a180f258520d73ced77c9293_56974_d383b73d7292ccc012d1fdbb40b5ec02.webp&#34;
+               width=&#34;760&#34;
+               height=&#34;457&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Some of my articles on AI infrastructure and hardware.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;talks-and-workshops&#34;&gt;Talks and Workshops&lt;/h2&gt;
+&lt;p&gt;A few of my talks and community engagements this year:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;https://ayushbits.github.io/talk/aqbench-poster-at-neurips-2026/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;NeurIPS 2026, Sydney&lt;/a&gt; — presented our work on air quality forecasting.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ayushbits.github.io/talk/agentic-ai-workshop-2026-at-iit-delhi/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Agentic AI Workshop, IIT Delhi&lt;/a&gt; — spoke on the NVIDIA Nemotron model family at the vLLM Inference Meetup on December 14, and moderated “The Rise of Autonomous Agentic AI” panel on December 16.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ayushbits.github.io/talk/national-ai-manthan-2.0-at-csjmu-kanpur/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;National AI Manthan 2.0, Kanpur&lt;/a&gt; — spoke about AI research, innovation and talent development.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;https://ayushbits.github.io/talk/frontier-bits-distributed-llm-training-with-nvidia-megatron/&#34;&gt;Frontier Bits, Bengaluru&lt;/a&gt; — led a technical session on NVIDIA Megatron and distributed LLM training on July 29. We covered data preparation, pretraining, post-training and how tensor, pipeline, context and expert parallelism divide the workload across accelerators. The event was hosted by Soket AI Labs in collaboration with Women in Product India.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Speaking about NVIDIA Megatron and distributed LLM training at Frontier Bits in Bengaluru&#34; srcset=&#34;
+               /post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_d721897b975551ea978d20f6913931ed.webp 400w,
+               /post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_47d96ed0eed6a48a3cde5ba908ff1755.webp 760w,
+               /post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_1200x1200_fit_q75_h2_lanczos_3.webp 1200w&#34;
+               src=&#34;https://ayushbits.github.io/post/2026-in-review/frontier-bits-megatron_huf443b884c80808a6bbdc5a3c4062757b_1776358_d721897b975551ea978d20f6913931ed.webp&#34;
+               width=&#34;570&#34;
+               height=&#34;760&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;At Frontier Bits, Bengaluru, July 2026.&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;mentoring&#34;&gt;Mentoring&lt;/h2&gt;
+&lt;p&gt;I continued interacting with students and professionals through &lt;a href=&#34;https://topmate.io/ayush_iitb&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Topmate&lt;/a&gt;, discussing research and career development. Receiving this little acknowledgement in December was particularly encouraging.&lt;/p&gt;
+&lt;p&gt;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+&lt;figure  &gt;
+  &lt;div class=&#34;d-flex justify-content-center&#34;&gt;
+    &lt;div class=&#34;w-100&#34; &gt;&lt;img alt=&#34;Topmate Certificate of Love, December 2026&#34; srcset=&#34;
+               /post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_1b85ccf43cde28c9875761973c748b04.webp 400w,
+               /post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_5d3821ea949aacab46731fc06e9b180b.webp 760w,
+               /post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_1200x1200_fit_q75_h2_lanczos_2.webp 1200w&#34;
+               src=&#34;https://ayushbits.github.io/post/2026-in-review/topmate-certificate_hu88f262ac553f60dffb44b1781e62f793_14208_1b85ccf43cde28c9875761973c748b04.webp&#34;
+               width=&#34;435&#34;
+               height=&#34;487&#34;
+               loading=&#34;lazy&#34; data-zoomable /&gt;&lt;/div&gt;
+  &lt;/div&gt;&lt;/figure&gt;
+&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Some kind words from the people I interacted with on Topmate.&lt;/em&gt;&lt;/p&gt;
+&lt;hr&gt;
+&lt;p&gt;Several new projects across very different fields are already taking shape for 2027, and I can’t wait to get started.&lt;/p&gt;
+&lt;p&gt;Thank you to everyone I worked with and learnt from this year.&lt;/p&gt;
+&lt;p&gt;Happy New Year!&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
